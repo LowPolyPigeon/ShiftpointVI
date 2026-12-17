@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="54" viewBox="0 -4 222 54" role="img" aria-labelledby="label">
+  <title id="label">Report compatibility</title>
+  <rect width="222" height="46" rx="23" fill="#222e46"/>
+  <g stroke="#91eadc" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="19" y="13.5" width="21" height="15" rx="2.8"/>
+    <path d="M29.5 28.5v4m-5 0h10m-9-11.3 2.8 2.8 5-5.5"/>
+  </g>
+  <text x="128" y="28.5" text-anchor="middle" fill="#edf4ff" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="16">Report compatibility</text>
+</svg>

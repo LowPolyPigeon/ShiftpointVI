@@ -8,7 +8,10 @@
 - **Four dashboard styles** with speed, RPM, gear and pedal input.
 - **Keyboard shortcuts** for turn signals and convertible roofs.
 
-[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)
+[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
+
+[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
+[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
 
 The first download isn’t available yet. Choose [Watch → Custom → Releases](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified when it’s ready.
 
@@ -53,11 +56,24 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
 | Default shortcut | Action |
 | --- | --- |
 | <kbd>F2</kbd> | Open the mod menu. |
-| <kbd>F1</kbd> | Show the vehicle guide and your current turn signal bindings. |
+| <kbd>F1</kbd> | Show the controls for the current vehicle, including flight controls in the pilot seat. |
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles. |
 
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
+
+**Controller** — Throttle limits apply to the keyboard. Controller triggers keep their analog range. Switching back to the keyboard keeps the selected drive mode.
+
+### Flight controls
+
+| Default controls | Plane | Helicopter |
+| --- | --- | --- |
+| <kbd>W</kbd> / <kbd>S</kbd> | Increase power / reduce power or brake | Ascend / descend |
+| Right click or <kbd>Num 5</kbd> | Nose up | Nose up |
+| Left click or <kbd>Num 8</kbd> | Nose down | Nose down |
+| <kbd>A</kbd> / <kbd>D</kbd> | Roll left / right | Roll left / right |
+| Tilt the mouse wheel or use <kbd>Num 4</kbd> / <kbd>Num 6</kbd> | Yaw left / right | Yaw left / right |
+| <kbd>H</kbd> | Toggle landing gear where available | — |
 
 ## Launcher compatibility
 
@@ -90,7 +106,7 @@ Shiftpoint checks for game build `1794606036` and the ViceHook functions it need
 
 </details>
 
-[Report compatibility](https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=Port%20and%20version%3A%20%0ALauncher%3A%20%0AShiftpoint%20version%3A%20%0AGPU%3A%20%0A%0ADashboard%2C%20RPM%20and%20gears%3A%20%0ADriving%20controls%3A%20)
+[Report compatibility][compatibility] · [Report an issue][issue]
 
 ## How Shiftpoint VI works
 
@@ -98,7 +114,8 @@ The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCo
 
 The installer is unsigned. The source and installer are currently private. Offline tests cover 329 vehicle definitions, all four dashboard styles, Auto mode, corrupted downloads and modified backups.
 
-- **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork, changes three Vice KBM bindings (accelerate, brake/reverse and bike sprint) and flags known conflicting mods. It can move those mods to backup. Shared folders can affect more than one launcher.
+- **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
+- **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
 - **Update checks.** Once per game launch, Shiftpoint asks [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release). The request sends no gameplay data, key presses or settings. A newer release triggers an **Update available** notice. Open **Menu → About** for details. You decide when to download and install it.
 - **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
