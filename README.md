@@ -51,7 +51,7 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with a preview of gradual steering"></a><br><strong>Smooth steering</strong> · Off by default<br>In cars and on motorcycles, short key presses turn the wheels more gently at low speed. Steering recenters gradually and responds faster as you accelerate. Press <kbd>Enter</kbd> for 50%, then use <kbd>←</kbd> and <kbd>→</kbd> in 5% steps. Controller input stays unchanged.</td>
+    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with Smooth steering at 40%"></a><br><strong>Smooth steering</strong> · Off by default<br>Press <kbd>Enter</kbd> or <kbd>Space</kbd> to start at 40%. Use <kbd>←</kbd> and <kbd>→</kbd> to adjust in 5% steps. With the default Vice KBM <kbd>A</kbd>/<kbd>D</kbd> keys, cars and motorcycles steer and recenter more gradually at low speed. Response gets quicker as you accelerate. Controller input stays unchanged.</td>
     <td width="50%" valign="top"><a href="images/drive-memory.png"><img src="images/drive-memory.png" alt="Drive tab showing the saved mode for a vehicle model"></a><br><strong>Drive memory</strong> · Off by default<br>With throttle limits enabled, Shiftpoint saves the last drive mode for each road vehicle model and restores it when you drive that model again.</td>
   </tr>
   <tr>
@@ -147,6 +147,7 @@ The source code is private. Offline tests cover 329 vehicle definitions, all fou
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
+- **Smooth steering.** When enabled, `SteeringAssist.exe` backs up the Vice KBM bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups`. It temporarily unbinds the default A/D steering pair so only Shiftpoint handles those turns. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
 - **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
 - **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
