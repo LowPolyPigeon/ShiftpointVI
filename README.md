@@ -4,19 +4,19 @@
 
 **GTA VI Story Mode** · Windows x64 · By [LowPolyPigeon](https://github.com/LowPolyPigeon)
 
-Back out of a tight spot at 10% throttle. Switch to Sport for the open road. Shiftpoint VI gives keyboard drivers four adjustable drive modes and a dashboard that changes with the vehicle.
+- **Four drive modes** with adjustable throttle limits for forward and reverse. Braking stays at full strength.
+- **Four dashboard styles** with speed, RPM, gear and pedal input.
+- **Keyboard shortcuts** for turn signals and convertible roofs.
 
 [![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)
 
-**Preview only** · The first build hasn’t been released yet. The button opens GitHub Releases. Choose [Watch → Custom → Releases](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified.
+The first download isn’t available yet. Choose [Watch → Custom → Releases](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified when it’s ready.
 
-## Inside the menu
+## Menu settings
 
-Press <kbd>F2</kbd> to open the menu on VODKA. In **Drive**, adjust a throttle limit and watch the pedal move in the preview. Each limit applies in forward and reverse. Braking stays at full strength.
+On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
 
 [![Drive tab with the throttle and reverse limits, a pedal preview and the Sport dashboard](images/tab-drive.jpg)](images/tab-drive.jpg)
-
-Use <kbd>Tab</kbd> to switch sections and the arrow keys to change settings. Select any screenshot below to see it full size.
 
 <table>
   <tr>
@@ -31,9 +31,9 @@ Use <kbd>Tab</kbd> to switch sections and the arrow keys to change settings. Sel
   </tr>
 </table>
 
-## Pick your dashboard
+## Dashboard styles
 
-Leave **Speedo** on **Auto** to match the vehicle, or use one style for every drive. Choose km/h or mph, move the HUD to any corner and hide individual indicators.
+**Auto** selects a style based on the vehicle. A manual selection applies to all vehicles. You can switch between km/h and mph, move the HUD to any corner and hide individual indicators.
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ Leave **Speedo** on **Auto** to match the vehicle, or use one style for every dr
   </tr>
 </table>
 
-## Behind the wheel
+## Keyboard controls
 
 ![Switching to Sport with Left Alt and opening the convertible roof with T](images/controls.jpg)
 
@@ -57,41 +57,46 @@ Leave **Speedo** on **Auto** to match the vehicle, or use one style for every dr
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles. |
 
-**If your runner reserves function keys**, check the shortcuts on the installer’s last screen. New VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner profiles start with <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Existing preferences take priority.
+On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
 
-## Will it work with my launcher?
+## Launcher compatibility
 
-Check which **runner** your launcher starts. That’s the program that runs the game and loads mods. For example, Americas Launcher can start VODKA or LarpCity. Choose the one you actually play with.
+Select the port your launcher runs. If it’s missing from the list, use **Browse files** to select its executable. Check the destination in **File details** before installing.
 
-**VODKA** is the reference setup. Use **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. For other launchers, **Browse files** lets you select the runner directly. Check the destination in **File details** before you confirm.
+- **Installer** — Installation and restore passed on simulated folder layouts for all ten ports below.
+- **In game** — An earlier build received live RPM and gear data on VODKA through Americas Launcher. The current build still needs in-game testing on all ten ports.
 
 <details>
-<summary><strong>Other runners and their requirements</strong></summary>
+<summary><strong>Requirements by port</strong></summary>
 
-These profiles are **experimental**. The installer has been tested with local copies of the folder layouts. Each runner still needs an in-game check for live RPM, gears and controls.
+All ports require native Windows DLL mod support.
 
-| Runner | What to check |
+| Port | What to check |
 | --- | --- |
+| VODKA | Choose **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. |
 | VIctory Bogdy | Use a build with native mods, such as 2.4 or 2.5. Disable competing menus in the launcher first. |
 | VODKA RDNA | Select the RDNA build’s own executable. |
 | DarlingLucia | Enable native mods in the launcher, then rescan. |
-| Larp AMD and LarpCity | Use a build with native DLL support and Xbox button prompts for Vice KBM. |
+| Larp AMD | Enable native mods and Xbox button prompts for Vice KBM. |
+| LarpCity | Enable native mods and Xbox button prompts for Vice KBM. |
 | ReVive | Check that mods are enabled for the active installation. |
 | GIMZZY | Use a v5 build with native mod support. Setup blocks older builds without a confirmed loader. |
 | Kelvaroq | Refresh the Mods page, enable the new DLLs and load ViceStart last. |
 | Clancy LARP | Enable native mods and check for duplicate plugins in other mods folders. |
-| VIctory, ReVIctory, Foxhound and Darner | Check the selected mods folder. ReVIctory requires native mods to be enabled in Launch Overrides. |
-| Custom runner | Select the executable and its existing `mods` folder. The runner must load native Windows DLLs. |
 
-Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. If either check fails, the dashboard stays inactive. A successful file check alone can’t confirm that the game loaded every plugin.
+**Other ports** · For VIctory, ReVIctory, Foxhound and Darner, check the selected mods folder. ReVIctory also requires native mods in Launch Overrides. For a custom runner, select its executable and existing `mods` folder.
+
+Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. If either check fails, the dashboard stays inactive.
 
 </details>
 
+[Report compatibility](https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=Port%20and%20version%3A%20%0ALauncher%3A%20%0AShiftpoint%20version%3A%20%0AGPU%3A%20%0A%0ADashboard%2C%20RPM%20and%20gears%3A%20%0ADriving%20controls%3A%20)
+
 ## How Shiftpoint VI works
 
-I built the dashboard and driving controls in **C++** and the Windows installer in **C# with WPF**. ViceHook loads the mod inside the game. A small adapter reads vehicle data through ViCore, so the tachometer, gear indicator and pedals follow what the car is doing.
+The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCore provides vehicle data through an adapter. The Windows installer uses **C# and WPF**.
 
-**Build status** · The test installer is unsigned. The source and installer are still private. My offline tests cover 329 vehicle definitions, four dashboard styles plus Auto, and installation and recovery with damaged downloads or modified backups.
+The installer is unsigned. The source and installer are currently private. Offline tests cover 329 vehicle definitions, all four dashboard styles, Auto mode, corrupted downloads and modified backups.
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork, changes three Vice KBM bindings (accelerate, brake/reverse and bike sprint) and flags known conflicting mods. It can move those mods to backup. Shared folders can affect more than one launcher.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
