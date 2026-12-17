@@ -8,12 +8,20 @@
 - **Four dashboard styles** with speed, RPM, gear and pedal input.
 - **Keyboard shortcuts** for turn signals and convertible roofs.
 
-[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
+[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
 
 [compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
 [issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
 
-The first download isn’t available yet. Choose [Watch → Custom → Releases](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified when it’s ready.
+**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility)
+
+## Installation
+
+1. Close GTA VI and run `Shiftpoint-VI-Setup.exe`. The Windows installer is unsigned.
+2. Select the launcher or port you use. Check **File details** before confirming. Setup backs up changed files and downloads any missing [required components](#how-shiftpoint-vi-works) from GitHub.
+3. Start Story Mode. Press **F2** for the menu or **F1** for the vehicle guide. Some ports use **Page Up** and **Page Down**. Setup shows your menu key when it finishes.
+
+To remove Shiftpoint, reopen the installer, select the same launcher and choose **Uninstall & restore**.
 
 ## Menu settings
 
@@ -112,7 +120,7 @@ Shiftpoint checks for game build `1794606036` and the ViceHook functions it need
 
 The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCore provides vehicle data through an adapter. The Windows installer uses **C# and WPF**.
 
-The installer is unsigned. The source and installer are currently private. Offline tests cover 329 vehicle definitions, all four dashboard styles, Auto mode, corrupted downloads and modified backups.
+The source code is private. Offline tests cover 329 vehicle definitions, all four dashboard styles, Auto mode, corrupted downloads and modified backups.
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
