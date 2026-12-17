@@ -5,8 +5,9 @@
 **GTA VI Story Mode** · Windows x64 · By [LowPolyPigeon](https://github.com/LowPolyPigeon)
 
 - **Four drive modes** with adjustable throttle limits for forward and reverse. Braking stays at full strength.
+- [**Smooth steering and drive memory**](#drive-and-controls) for keyboard drivers. Both are optional.
 - **Four dashboard styles** with speed, RPM, gear and pedal input.
-- **Keyboard shortcuts** for turn signals and convertible roofs.
+- **Vehicle controls** for turn signals, hazard lights and convertible roofs.
 
 [![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
 
@@ -29,13 +30,15 @@
 
 On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
 
-[![Drive tab with the throttle and reverse limits, a pedal preview and the Sport dashboard](images/tab-drive.jpg)](images/tab-drive.jpg)
+*The Drive and Controls previews show the development build.*
+
+[![Drive tab with Smooth steering selected below the four throttle limits](images/tab-drive.jpg)](images/tab-drive.jpg)
 
 <table>
   <tr>
     <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab showing automatic dashboard selection"></a><br><strong>Speedo</strong><br>Style, units and size</td>
     <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab showing the pedal bars in the dashboard preview"></a><br><strong>Dash</strong><br>Lights, signals and pedals</td>
-    <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Controls tab showing the convertible roof shortcuts"></a><br><strong>Controls</strong><br>Vehicle guide and roof keys</td>
+    <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Controls tab showing a mouse wheel click to toggle hazard lights"></a><br><strong>Controls</strong><br>Vehicle guide, roof and hazards</td>
   </tr>
   <tr>
     <td align="center"><a href="images/tab-alerts.jpg"><img src="images/tab-alerts.jpg" alt="Alerts tab showing a roof notification"></a><br><strong>Alerts</strong><br>Drive mode and roof alerts</td>
@@ -43,6 +46,21 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
     <td align="center"><a href="images/tab-menu.jpg"><img src="images/tab-menu.jpg" alt="Menu settings tab showing the shortcut for opening the menu"></a><br><strong>Menu</strong><br>Shortcut, size and opacity</td>
   </tr>
 </table>
+
+### Drive and Controls
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with a preview of gradual steering"></a><br><strong>Smooth steering</strong> · Off by default<br>Keyboard steering responds quickly at low speeds and becomes more gradual from 10 to 100 km/h. Press <kbd>Enter</kbd> for 50%, then use <kbd>←</kbd> and <kbd>→</kbd> in 5% steps. Controller steering stays unchanged.</td>
+    <td width="50%" valign="top"><a href="images/drive-memory.png"><img src="images/drive-memory.png" alt="Drive tab showing the saved mode for a vehicle model"></a><br><strong>Drive memory</strong> · Off by default<br>With throttle limits enabled, Shiftpoint saves the last drive mode for each road vehicle model and restores it when you drive that model again.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="images/hazard-lights.png"><img src="images/hazard-lights.png" alt="Controls tab showing the wheel click shortcut for hazards"></a><br><strong>Hazard lights</strong> · On by default<br>Click the mouse wheel to switch hazards on or off. With standard Vice KBM bindings, hold the wheel button to look behind.</td>
+    <td valign="top"><a href="images/automatic-hazards.png"><img src="images/automatic-hazards.png" alt="Controls tab showing both indicators during hard braking"></a><br><strong>Automatic hazards</strong> · On by default<br>Brake hard in a car from 100 km/h or more with both signals off. The hazards flash for up to five seconds. Accelerating or signaling a turn cancels them.</td>
+  </tr>
+</table>
+
+The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold wheel** when the vehicle and mouse bindings support both actions.
 
 ## Dashboard styles
 
@@ -59,7 +77,7 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
   </tr>
 </table>
 
-## Keyboard controls
+## Keyboard and mouse controls
 
 ![Switching to Sport with Left Alt and opening the convertible roof with T](images/controls.jpg)
 
@@ -68,6 +86,9 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
 | <kbd>F2</kbd> | Open the mod menu. |
 | <kbd>F1</kbd> | Show the controls for the current vehicle, including flight controls in the pilot seat. |
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
+| Tilt the mouse wheel left or right | Signal a turn. |
+| Click the mouse wheel | Toggle hazard lights. |
+| Hold the mouse wheel | Look behind with standard Vice KBM bindings. |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles. |
 
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
