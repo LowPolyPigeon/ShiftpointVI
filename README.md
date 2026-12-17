@@ -24,7 +24,9 @@
 
 **Updates.** When you see **Update available** in the game, open **Menu → About** for instructions. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
 
-**Uninstall.** Reopen the installer, select the same launcher and choose **Uninstall & restore**.
+**Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
+
+**Uninstall.** Reopen the installer, select the same launcher and choose **Uninstall & restore**. Setup returns the backed-up plugins to their original folders.
 
 ## Menu settings
 
