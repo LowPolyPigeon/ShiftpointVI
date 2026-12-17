@@ -87,6 +87,7 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 | --- | --- |
 | <kbd>F2</kbd> | Open the mod menu. |
 | <kbd>F1</kbd> | Show the controls for the current vehicle, including flight controls in the pilot seat. |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
 | Tilt the mouse wheel left or right | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
@@ -149,7 +150,8 @@ The source code is private. Offline tests cover 329 vehicle definitions, all fou
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
-- **Smooth steering.** When enabled, `SteeringAssist.exe` backs up the Vice KBM bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups`. It temporarily unbinds the default A/D steering pair so only Shiftpoint handles those turns. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
+- **Smooth steering.** Only supported cars and motorcycles use smoothing. When you enter a parked vehicle with the engine off, Shiftpoint waits for ignition or movement before taking over A/D. If steering stops responding, it returns A/D to Vice KBM.
+- **Steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
 - **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
 - **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
