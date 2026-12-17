@@ -21,7 +21,9 @@
 2. Select the launcher or port you use. Check **File details** before confirming. Setup backs up changed files and downloads any missing [required components](#how-shiftpoint-vi-works) from GitHub.
 3. Start Story Mode. Press **F2** for the menu or **F1** for the vehicle guide. Some ports use **Page Up** and **Page Down**. Setup shows your menu key when it finishes.
 
-To remove Shiftpoint, reopen the installer, select the same launcher and choose **Uninstall & restore**.
+**Updates.** When you see **Update available** in the game, open **Menu → About** for instructions. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
+
+**Uninstall.** Reopen the installer, select the same launcher and choose **Uninstall & restore**.
 
 ## Menu settings
 
@@ -125,7 +127,7 @@ The source code is private. Offline tests cover 329 vehicle definitions, all fou
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
-- **Update checks.** Once per game launch, Shiftpoint asks [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release). The request sends no gameplay data, key presses or settings. A newer release triggers an **Update available** notice. Open **Menu → About** for details. You decide when to download and install it.
+- **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
 - **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
 
 <details>
