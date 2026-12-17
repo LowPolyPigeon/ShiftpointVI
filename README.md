@@ -51,7 +51,7 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with a preview of gradual steering"></a><br><strong>Smooth steering</strong> · Off by default<br>Adjust how gradually the keyboard turns the wheels at any speed. Press <kbd>Enter</kbd> for 50%, then use <kbd>←</kbd> and <kbd>→</kbd> in 5% steps. Controller steering stays unchanged.</td>
+    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with a preview of gradual steering"></a><br><strong>Smooth steering</strong> · Off by default<br>In cars and on motorcycles, short key presses turn the wheels more gently at low speed. Steering recenters gradually and responds faster as you accelerate. Press <kbd>Enter</kbd> for 50%, then use <kbd>←</kbd> and <kbd>→</kbd> in 5% steps. Controller input stays unchanged.</td>
     <td width="50%" valign="top"><a href="images/drive-memory.png"><img src="images/drive-memory.png" alt="Drive tab showing the saved mode for a vehicle model"></a><br><strong>Drive memory</strong> · Off by default<br>With throttle limits enabled, Shiftpoint saves the last drive mode for each road vehicle model and restores it when you drive that model again.</td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 | Tilt the mouse wheel left or right | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
 | Hold the mouse wheel | Look behind with standard Vice KBM bindings. |
-| <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles. |
+| <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
 
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
 
