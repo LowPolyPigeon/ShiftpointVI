@@ -2,14 +2,17 @@
 
 # Shiftpoint VI
 
-**Preview · No public download yet**  
-By [LowPolyPigeon](https://github.com/LowPolyPigeon) · GTA VI Story Mode · Windows x64 · Americas Launcher or standalone VODKA
+**GTA VI Story Mode** · Windows x64 · By [LowPolyPigeon](https://github.com/LowPolyPigeon)
 
 Back out of a tight spot at 10% throttle. Switch to Sport for the open road. Shiftpoint VI gives keyboard drivers four adjustable drive modes and a dashboard that changes with the vehicle.
 
+[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)
+
+**Preview only** · The first build hasn’t been released yet. The button opens GitHub Releases. Choose [Watch → Custom → Releases](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository) to get notified.
+
 ## Inside the menu
 
-Press <kbd>F2</kbd> to open the menu. In **Drive**, adjust a throttle limit and watch the pedal move in the preview. Each limit applies in forward and reverse. Braking stays at full strength.
+Press <kbd>F2</kbd> to open the menu on VODKA. In **Drive**, adjust a throttle limit and watch the pedal move in the preview. Each limit applies in forward and reverse. Braking stays at full strength.
 
 [![Drive tab with the throttle and reverse limits, a pedal preview and the Sport dashboard](images/tab-drive.jpg)](images/tab-drive.jpg)
 
@@ -54,8 +57,80 @@ Leave **Speedo** on **Auto** to match the vehicle, or use one style for every dr
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles. |
 
-## Follow development
+**If your runner reserves function keys**, check the shortcuts on the installer’s last screen. New VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner profiles start with <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Existing preferences take priority.
 
-Watch this repository for the first public release. Shiftpoint checks GitHub when you start the game. If a newer release is available, the mod menu shows **Update available** in the top right. Open **Menu → About** for details.
+## Will it work with my launcher?
 
-**Built with** [ViceHook](https://github.com/0x000NULL/vicehook) by 0x000NULL · [ViCore](https://github.com/M4cs/vi-mods) by M4cs · [Vice KBM](https://github.com/Eckanom/ViceKBM) by Eckanom
+Check which **runner** your launcher starts. That’s the program that runs the game and loads mods. For example, Americas Launcher can start VODKA or LarpCity. Choose the one you actually play with.
+
+**VODKA** is the reference setup. Use **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. For other launchers, **Browse files** lets you select the runner directly. Check the destination in **File details** before you confirm.
+
+<details>
+<summary><strong>Other runners and their requirements</strong></summary>
+
+These profiles are **experimental**. The installer has been tested with local copies of the folder layouts. Each runner still needs an in-game check for live RPM, gears and controls.
+
+| Runner | What to check |
+| --- | --- |
+| VIctory Bogdy | Use a build with native mods, such as 2.4 or 2.5. Disable competing menus in the launcher first. |
+| VODKA RDNA | Select the RDNA build’s own executable. |
+| DarlingLucia | Enable native mods in the launcher, then rescan. |
+| Larp AMD and LarpCity | Use a build with native DLL support and Xbox button prompts for Vice KBM. |
+| ReVive | Check that mods are enabled for the active installation. |
+| GIMZZY | Use a v5 build with native mod support. Setup blocks older builds without a confirmed loader. |
+| Kelvaroq | Refresh the Mods page, enable the new DLLs and load ViceStart last. |
+| Clancy LARP | Enable native mods and check for duplicate plugins in other mods folders. |
+| VIctory, ReVIctory, Foxhound and Darner | Check the selected mods folder. ReVIctory requires native mods to be enabled in Launch Overrides. |
+| Custom runner | Select the executable and its existing `mods` folder. The runner must load native Windows DLLs. |
+
+Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. If either check fails, the dashboard stays inactive. A successful file check alone can’t confirm that the game loaded every plugin.
+
+</details>
+
+## How Shiftpoint VI works
+
+I built the dashboard and driving controls in **C++** and the Windows installer in **C# with WPF**. ViceHook loads the mod inside the game. A small adapter reads vehicle data through ViCore, so the tachometer, gear indicator and pedals follow what the car is doing.
+
+**Build status** · The test installer is unsigned. The source and installer are still private. My offline tests cover 329 vehicle definitions, four dashboard styles plus Auto, and installation and recovery with damaged downloads or modified backups.
+
+- **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork, changes three Vice KBM bindings (accelerate, brake/reverse and bike sprint) and flags known conflicting mods. It can move those mods to backup. Shared folders can affect more than one launcher.
+- **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
+- **Update checks.** Once per game launch, Shiftpoint asks [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release). The request sends no gameplay data, key presses or settings. A newer release triggers an **Update available** notice. Open **Menu → About** for details. You decide when to download and install it.
+- **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
+
+<details>
+<summary><strong>Verify the three third-party downloads (SHA-256)</strong></summary>
+
+Setup reuses matching copies of these components. When it needs a download, it checks both the archive and the main DLL against the expected SHA-256 values. A mismatch stops installation.
+
+The links below point to the authors’ releases. These hashes cover the **downloaded archives** only.
+
+**[ViceHook 0.11.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.11.0)** by 0x000NULL · `ViceHook-0.11.0-windows-x64.zip`
+
+```text
+3C7C60E3EBDAA13C096F8056F3A8351565E9C556EBA7C1D7C5C2DB9CBFE806D6
+```
+
+**[ViCore 1.2](https://github.com/M4cs/vi-mods/releases/tag/build-3.1)** by M4cs · `Coastline.zip`
+
+```text
+3F0BB4FCF6088854938FA68506D378B420D45D8D643E8F6E969B91441FF74697
+```
+
+Setup takes only `ViCore.dll` from this archive. ViCore looks for a file named `Coastline.dll`, so Shiftpoint uses that name for its own vehicle data adapter.
+
+**[Vice KBM 2026.12.14](https://github.com/Eckanom/ViceKBM/releases/tag/v2026.12.14)** by Eckanom · `ViceKBM-manual-2026.12.14.zip`
+
+```text
+61BDFEB2A94E047BACF2DB1E9B953BB5DF69D8A7207754AE708F9099EB4BF0E9
+```
+
+To check an archive yourself, open PowerShell in its download folder and run [Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) with the archive’s filename.
+
+```powershell
+(Get-FileHash -LiteralPath .\Coastline.zip -Algorithm SHA256).Hash
+```
+
+Compare all 64 characters with the value above. A match confirms you have the expected file. It cannot establish that the code is safe or verify the Shiftpoint installer itself.
+
+</details>
