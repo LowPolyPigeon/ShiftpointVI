@@ -1,5 +1,9 @@
 ![Shiftpoint VI driving HUD for GTA VI Story Mode](images/cover.jpg)
 
+<!--
+portwatch-verify-e4zngckxesip
+-->
+
 <p align="center">
   <strong>7 dashboards · 4 drive modes · Custom&nbsp;shortcuts</strong>
 </p>
