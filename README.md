@@ -34,7 +34,7 @@ On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tab
 
 *The Drive and Controls previews show the development build.*
 
-[![Drive tab with Smooth steering selected below the four throttle limits](images/tab-drive.jpg)](images/tab-drive.jpg)
+[![Drive tab showing the Comfort throttle limit at 30% for forward and reverse, with full braking](images/tab-drive.jpg)](images/tab-drive.jpg)
 
 <table>
   <tr>
