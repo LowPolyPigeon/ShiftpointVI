@@ -14,7 +14,7 @@
 [compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
 [issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
 
-**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility) · [New HUD preview](#new-hud-preview)
+**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility) · [Night mode](#night-mode)
 
 ## Installation
 
@@ -40,7 +40,7 @@ In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. 
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab with the Motorcycle preview selected by Auto"></a><br><strong>Speedo</strong><br>Styles, size and motion</td>
+    <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab with the Motorcycle preview selected by Auto"></a><br><strong>Speedo</strong><br>Styles, size and night mode</td>
     <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab with the amber traction warning preview and separate tire warning switch"></a><br><strong>Dash</strong><br>Lights, pedals and warnings</td>
     <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Controls tab showing a mouse wheel click to toggle hazard lights"></a><br><strong>Controls</strong><br>Vehicle guide, roof and hazards</td>
   </tr>
@@ -66,6 +66,12 @@ In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. 
 
 The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold wheel** when the vehicle and mouse bindings support both actions.
 
+## Night mode
+
+All seven dashboards switch to warmer colors at dusk and back at dawn. Choose **Auto** or **Off** in **Speedo → Night mode**.
+
+[![Sport dashboard at night with a warm yellow speed readout and amber RPM gauge](images/night-sport.jpg)](images/night-sport.jpg)
+
 ## Dashboard styles
 
 In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the vehicle. Switch between km/h and mph on the road, move the HUD to any corner and hide individual indicators.
@@ -81,9 +87,7 @@ In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the
   </tr>
 </table>
 
-### New HUD preview
-
-[v1.0.5](https://github.com/LowPolyPigeon/ShiftpointVI/releases/tag/v1.0.5) adds three dashboards and two warning lights.
+### Motorcycle, Marine, Minimal and warning lights
 
 <table>
   <tr>
@@ -98,7 +102,7 @@ In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the
 
 **Speedo → Style** shows each of the seven layouts for two seconds on Auto. Your in-game dashboard stays matched to the vehicle. **Dynamic HUD** dims the display when stopped. **Startup sweep** briefly moves the gauge when you start the engine.
 
-**Dash** lets you toggle each warning separately. The traction indicator uses vehicle movement and available telemetry to detect a skid. It never changes grip. The comparison below shows both warnings active on all six compatible styles.
+**Dash** previews each indicator as you select it. You can turn the two warnings on or off separately. The traction indicator uses vehicle movement and available telemetry to detect a skid. It never changes grip. The comparison below shows both warnings active on all six compatible styles.
 
 [![Modern, Sport, Classic, Utility, Motorcycle and Minimal dashboards with both warning lights active](images/road-indicators.jpg)](images/road-indicators.jpg)
 
@@ -121,7 +125,7 @@ In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
 | <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | Operate the lift on forklifts and telehandlers. Use the regular horn key to honk. |
 
-The dashboard hides when you open the pause menu or map. While aiming or using the weapon or radio wheel, the game takes priority over conflicting vehicle shortcuts.
+The dashboard hides when you open the pause menu or map. If you switch windows while the game stays in view, the HUD and open menu stay visible. While aiming or using the weapon or radio wheel, the game takes priority over conflicting vehicle shortcuts.
 
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
 
