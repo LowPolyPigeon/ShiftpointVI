@@ -18,7 +18,7 @@ portwatch-verify-e4zngckxesip
 
 1. Close GTA VI. Run the unsigned installer and select your launcher.
 2. Review **File details**. Setup backs up files and downloads missing components.
-3. Start Story Mode. <kbd>F2</kbd> opens the menu. <kbd>F1</kbd>&nbsp;shows the guide **only in a vehicle**.
+3. Start Story Mode. By default, <kbd>F2</kbd> opens the menu and <kbd>F1</kbd> shows the guide **only in a vehicle**.
 
 <details>
 <summary><strong>Launcher compatibility and alternate keys</strong></summary>
