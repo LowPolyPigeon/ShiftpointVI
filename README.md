@@ -1,118 +1,130 @@
 ![Shiftpoint VI driving HUD for GTA VI Story Mode](images/cover.jpg)
 
-# Shiftpoint VI
+<p align="center">
+  <strong>7 dashboards · 4 drive modes · Custom&nbsp;shortcuts</strong>
+</p>
 
-**GTA VI Story Mode** · Windows x64 · By [LowPolyPigeon](https://github.com/LowPolyPigeon)
+<p align="center">
+  <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe"><img src="images/download.svg" alt="Download latest version" width="260"></a><br>
+  <sub>Windows x64 &nbsp; · &nbsp; <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt">SHA-256</a></sub>
+</p>
 
-- **Four drive modes** with adjustable throttle limits for forward and reverse. Braking stays at full strength.
-- [**Smooth steering and drive memory**](#drive-and-controls) for keyboard drivers. Both are optional.
-- **[Seven dashboard styles](#dashboard-styles)** including Motorcycle, Marine and Minimal. Choose the size, position and units.
-- **Vehicle controls** for turn signals, hazard lights and convertible roofs.
+## Quick start
 
-[![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
+1. Close GTA VI. Run the unsigned installer and select your launcher.
+2. Review **File details**. Setup backs up files and downloads missing components.
+3. Start Story Mode. <kbd>F2</kbd> opens the menu. <kbd>F1</kbd>&nbsp;shows the guide **only in a vehicle**.
 
-[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
-[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
+<details>
+<summary><strong>Launcher compatibility and alternate keys</strong></summary>
 
-**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility) · [Night mode](#night-mode)
+Choose the port you launch. If it’s missing, select **Browse files** and choose its executable. Check the destination in **File details**. Setup reuses or downloads ViceHook, ViCore and Vice KBM.
 
-## Installation
+Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. Each port needs native Windows DLL support. Setup and restore were tested on simulated folders for the ten ports below. In-game support still depends on your build.
 
-1. Close GTA VI and run `Shiftpoint-VI-Setup.exe`. The Windows installer is unsigned.
-2. Select the launcher or port you use. Check **File details** before confirming. Setup backs up changed files and downloads any missing [required components](#how-shiftpoint-vi-works) from GitHub.
-3. Start Story Mode. Press **F2** to open the menu. **F1** shows the vehicle guide **only while you’re in a vehicle**.
+| Port | What to check |
+| --- | --- |
+| VODKA | Choose **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. |
+| VIctory Bogdy | Use a build with native mods, such as 2.4 or 2.5. Disable competing menus in the launcher first. |
+| VODKA RDNA | Select the RDNA build’s own executable. |
+| DarlingLucia | Enable native mods in the launcher, then rescan. |
+| Larp AMD | Enable native mods and Xbox button prompts for Vice KBM. |
+| LarpCity | Enable native mods and Xbox button prompts for Vice KBM. |
+| ReVive | Check that mods are enabled for the active installation. |
+| GIMZZY | Use a v5 build with native mod support. Setup blocks older builds without a confirmed loader. |
+| Kelvaroq | Refresh the Mods page, enable the new DLLs and load ViceStart last. |
+| Clancy LARP | Enable native mods and check for duplicate plugins in other mods folders. |
 
-Some ports use **Page Up** for the menu and **Page Down** for the guide. Setup shows your menu key when it finishes.
+**Other ports** · For VIctory, ReVIctory, Foxhound and Darner, check the selected mods folder. ReVIctory also requires native mods in Launch Overrides. For a custom runner, select its executable and existing `mods` folder.
 
-**Updates.** A six-second notice shows your menu key when an update is available. You can also check **Menu → About**. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
+Some ports use <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup shows your menu key when it finishes.
 
-**Repair.** Close the game and reopen the installer for the same launcher. If setup detects missing files or damaged settings, choose **Review repair**. Check the proposed changes before confirming. Setup backs up affected files first.
-
-**Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
-
-**Uninstall.** Reopen the installer, select the same launcher and choose **Uninstall & restore**. Setup returns the backed-up plugins to their original folders.
-
-## Menu settings
-
-On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
-
-**[Controls → Mouse sensitivity](images/tab-controls.jpg)** adjusts the camera both on foot and in vehicles. Use <kbd>←</kbd> and <kbd>→</kbd> to change it instantly. Press <kbd>Enter</kbd> or <kbd>Space</kbd> to use your original Vice KBM value. Live adjustment requires the supported Vice KBM build (2026.12.14).
-
-In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. Automatic shows the controls the first time you enter each vehicle in a session. Choose how long they stay visible, from 3 to 15 seconds.
+</details>
 
 [![Drive tab showing the Comfort throttle limit at 30% for forward and reverse, with full braking](images/tab-drive.jpg)](images/tab-drive.jpg)
 
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab with the Motorcycle preview selected by Auto"></a><br><strong>Speedo</strong><br>Styles, size and night mode</td>
-    <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab with the amber traction warning preview and separate tire warning switch"></a><br><strong>Dash</strong><br>Lights, pedals and warnings</td>
-    <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Mouse sensitivity for the in-game camera, with a character on foot"></a><br><strong>Controls</strong><br>Mouse sensitivity and vehicle shortcuts</td>
-  </tr>
-  <tr>
-    <td align="center"><a href="images/tab-alerts.jpg"><img src="images/tab-alerts.jpg" alt="Alerts tab showing a roof notification"></a><br><strong>Alerts</strong><br>Drive mode and roof alerts</td>
-    <td align="center"><a href="images/tab-layout.jpg"><img src="images/tab-layout.jpg" alt="Layout tab showing dashboard positioning and shading"></a><br><strong>Layout</strong><br>Position and background</td>
-    <td align="center"><a href="images/tab-menu.jpg"><img src="images/tab-menu.jpg" alt="About with live checks for ViceHook, ViCore, Vice KBM bindings and telemetry"></a><br><strong>Menu</strong><br>Shortcuts and diagnostics</td>
-  </tr>
-</table>
+## Features and controls
 
-### Drive and Controls
+<details open>
+<summary><strong>Dashboard styles and night mode</strong></summary>
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="images/smooth-steering.png"><img src="images/smooth-steering.png" alt="Drive tab with Smooth steering at 40%"></a><br><strong>Smooth steering</strong> · Off by default<br>Press <kbd>Enter</kbd> or <kbd>Space</kbd> to start at 40%. Use <kbd>←</kbd> and <kbd>→</kbd> to adjust in 5% steps. With the default Vice KBM <kbd>A</kbd>/<kbd>D</kbd> keys, cars and motorcycles steer and recenter more gradually at low speed. Response gets quicker as you accelerate. Controller input stays unchanged.</td>
-    <td width="50%" valign="top"><a href="images/drive-memory.png"><img src="images/drive-memory.png" alt="Drive tab showing the saved mode for a vehicle model"></a><br><strong>Drive memory</strong> · Off by default<br>With throttle limits enabled, Shiftpoint saves the last drive mode for each road vehicle model and restores it when you drive that model again.</td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="images/hazard-lights.png"><img src="images/hazard-lights.png" alt="Controls tab showing the wheel click shortcut for hazards"></a><br><strong>Hazard lights</strong> · On by default<br>Click the mouse wheel to switch hazards on or off. With standard Vice KBM bindings, hold the wheel button to look behind.</td>
-    <td valign="top"><a href="images/automatic-hazards.png"><img src="images/automatic-hazards.png" alt="Controls tab showing hazards near a full stop"></a><br><strong>Automatic hazards</strong> · On by default<br>Brake hard from 100 km/h or more with both signals off. If you keep braking down to 10 km/h, the hazards flash for up to five seconds. Accelerating or signaling a turn cancels them.</td>
-  </tr>
-</table>
+Choose **Speedo → Style → Auto** to match your vehicle, or select a style. Set the size, position and road speed units in the menu.
 
-The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold wheel** when the vehicle and mouse bindings support both actions.
+<p align="center">
+  <a href="images/modern.jpg"><img width="49%" src="images/modern.jpg" alt="Modern dashboard"></a>
+  <a href="images/sport.jpg"><img width="49%" src="images/sport.jpg" alt="Sport dashboard"></a>
+  <br><sub>Modern &nbsp; / &nbsp; Sport</sub>
+</p>
 
-## Night mode
+<p align="center">
+  <a href="images/classic.jpg"><img width="49%" src="images/classic.jpg" alt="Classic dashboard"></a>
+  <a href="images/utility.jpg"><img width="49%" src="images/utility.jpg" alt="Utility dashboard"></a>
+  <br><sub>Classic &nbsp; / &nbsp; Utility</sub>
+</p>
 
-All seven dashboards switch to warmer colors at dusk and back at dawn. Choose **Auto** or **Off** in **Speedo → Night mode**.
+<p align="center">
+  <a href="images/motorcycle.jpg"><img width="49%" src="images/motorcycle.jpg" alt="Motorcycle dashboard"></a>
+  <a href="images/marine.jpg"><img width="49%" src="images/marine.jpg" alt="Marine dashboard"></a>
+  <br><sub>Motorcycle &nbsp; / &nbsp; Marine</sub>
+</p>
+
+<p align="center">
+  <a href="images/minimal.jpg"><img width="49%" src="images/minimal.jpg" alt="Minimal dashboard"></a>
+  <a href="images/warning-lights.jpg"><img width="49%" src="images/warning-lights.jpg" alt="Tire and traction warnings"></a>
+  <br><sub>Minimal &nbsp; / &nbsp; Traction and tire warnings</sub>
+</p>
+
+- **Motorcycle** adds a shift indicator. Boats use **Marine** with knots and a heading when available.
+- **Minimal** shows speed and gear. Enabled warnings still appear when needed.
+- **Dynamic HUD** dims the dashboard at a stop. **Startup sweep** animates the gauge at ignition.
+- In **Dash**, turn traction and tire warnings on or off separately. Amber indicates a skid, pink a damaged tire. [Compare the indicators](images/road-indicators.jpg)
+
+**Night mode** switches all seven dashboards to warmer colors at dusk. Select **Auto** or **Off** in Speedo.
 
 [![Sport dashboard at night with a warm yellow speed readout and amber RPM gauge](images/night-sport.jpg)](images/night-sport.jpg)
 
-## Dashboard styles
+</details>
 
-In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the vehicle. Switch between km/h and mph on the road, move the HUD to any corner and hide individual indicators.
+<details open>
+<summary><strong>Drive modes, steering and hazards</strong></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="images/modern.jpg" alt="Digital speed readout with a horizontal RPM gauge and circular gear indicator"><br><strong>Modern</strong></td>
-    <td width="50%" align="center"><img src="images/sport.jpg" alt="Angled RPM bar with a redline and a large gear indicator"><br><strong>Sport</strong></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="images/classic.jpg" alt="Circular tachometer around a digital speed readout"><br><strong>Classic</strong></td>
-    <td width="50%" align="center"><img src="images/utility.jpg" alt="High-contrast amber and white dashboard with a segmented RPM bar"><br><strong>Utility</strong></td>
-  </tr>
-</table>
+Use <kbd>Left Alt</kbd> to cycle through **Slow**, **Comfort**, **Normal** and **Sport**. Adjust forward and reverse throttle in the Drive tab. Braking stays at full strength.
 
-### Motorcycle, Marine, Minimal and warning lights
+- [Smooth steering](images/smooth-steering.png) eases A/D input on cars and motorcycles at low speed. Press Enter to enable it at 40%. Custom steering keys and controller input stay unchanged.
+- [Drive memory](images/drive-memory.png) remembers the last mode for each vehicle model when throttle limits are on.
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="images/motorcycle.jpg"><img src="images/motorcycle.jpg" alt="Motorcycle dashboard with a segmented amber tachometer and gear indicator"></a><br><strong>Motorcycle</strong><br>Auto selects a high-RPM tachometer and shift indicator on supported motorcycles.</td>
-    <td width="50%" valign="top"><a href="images/marine.jpg"><img src="images/marine.jpg" alt="Marine dashboard at 26.2 knots with a heading of 063 degrees northeast"></a><br><strong>Marine</strong><br>Boats always show speed in knots. Heading appears when available.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="images/minimal.jpg"><img src="images/minimal.jpg" alt="Minimal dashboard showing speed, gear and road units"></a><br><strong>Minimal</strong><br>Select this style for speed and gear only. Enabled warnings appear when needed.</td>
-    <td width="50%" valign="top"><a href="images/warning-lights.jpg"><img src="images/warning-lights.jpg" alt="Sport dashboard with amber traction loss and pink tire warnings between the lights and drive modes"></a><br><strong>Road warnings</strong><br>Amber flashes during a skid or burnout. Pink stays on until the tire is repaired.</td>
-  </tr>
-</table>
+Both options start off. In Controls, you can also turn off [manual hazards](images/hazard-lights.png) or [automatic hazards](images/automatic-hazards.png) separately. Brake hard from at least 100 km/h to 10 km/h with both signals off to trigger a five-second flash. Accelerating or indicating cancels it.
 
-**Speedo → Style** shows each of the seven layouts for two seconds on Auto. Your in-game dashboard stays matched to the vehicle. **Dynamic HUD** dims the display when stopped. **Startup sweep** briefly moves the gauge when you start the engine.
+</details>
 
-**Dash** previews each indicator as you select it. You can turn the two warnings on or off separately. The traction indicator uses vehicle movement and available telemetry to detect a skid. It never changes grip. The comparison below shows both warnings active on all six compatible styles.
+<details open>
+<summary><strong>Menu settings and diagnostics</strong></summary>
 
-[![Modern, Sport, Classic, Utility, Motorcycle and Minimal dashboards with both warning lights active](images/road-indicators.jpg)](images/road-indicators.jpg)
+Use <kbd>Tab</kbd> to switch tabs and the arrow keys to select and adjust settings. Press <kbd>Enter</kbd> to change a shortcut.
 
-**[Menu → About](images/tab-menu.jpg)** shows whether ViceHook is running, ViCore is loaded, Vice KBM bindings were found and live RPM and gear data are available.
+<p align="center">
+  <a href="images/tab-speedo.jpg"><img width="32%" src="images/tab-speedo.jpg" alt="Speedo tab"></a>
+  <a href="images/tab-dash.jpg"><img width="32%" src="images/tab-dash.jpg" alt="Dash tab"></a>
+  <a href="images/tab-controls.jpg"><img width="32%" src="images/tab-controls.jpg" alt="Controls tab"></a>
+  <br><sub>Speedo &nbsp; / &nbsp; Dash &nbsp; / &nbsp; Controls</sub>
+</p>
 
-## Keyboard and mouse controls
+<p align="center">
+  <a href="images/tab-alerts.jpg"><img width="32%" src="images/tab-alerts.jpg" alt="Alerts tab"></a>
+  <a href="images/tab-layout.jpg"><img width="32%" src="images/tab-layout.jpg" alt="Layout tab"></a>
+  <a href="images/tab-menu.jpg"><img width="32%" src="images/tab-menu.jpg" alt="Menu tab"></a>
+  <br><sub>Alerts &nbsp; / &nbsp; Layout &nbsp; / &nbsp; Menu</sub>
+</p>
+
+- **Mouse sensitivity** adjusts the camera on foot and in vehicles. With Vice KBM 2026.12.14, changes take effect immediately. Press Enter or Space to restore the original value.
+- **Menu → About** checks ViceHook, ViCore, Vice KBM and vehicle telemetry. Open **Controls** in the panel header to see your shortcuts and resolve conflicts.
+
+</details>
+
+<details open>
+<summary><strong>Keyboard, mouse and flight controls</strong></summary>
+
+In **Controls**, press <kbd>Enter</kbd> on **Drive mode key**, **Hazard key** or **Horn / nitro key**, then press the new key. Check **Menu → About → Controls** if a shortcut stops working.
 
 ![Switching to Sport with Left Alt and opening the convertible roof with T](images/controls.jpg)
 
@@ -123,16 +135,17 @@ In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the
 | <kbd>F1</kbd> | Toggle the vehicle guide. Only works in a vehicle. Pilots see flight controls. |
 | Hold <kbd>W</kbd> or <kbd>S</kbd> | Start moving as you take the driver’s seat. If the engine stays off at a standstill, Shiftpoint retries once. |
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
-| <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
+| <kbd>Left Alt</kbd> | Switch drive mode. Default limits are 10%, 30%, 50% and 100%. |
+| <kbd>Shift</kbd> | Tap for the horn. Hold for nitro on supported vehicles. |
 | Tilt the mouse wheel left or right | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
 | Hold the mouse wheel | Look behind with standard Vice KBM bindings. |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
 | <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | Operate the lift on forklifts and telehandlers. Use the regular horn key to honk. |
 
-The dashboard hides when you open the pause menu or map. If you switch windows while the game stays in view, the HUD and open menu stay visible. While aiming or using the weapon or radio wheel, the game takes priority over conflicting vehicle shortcuts.
-
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
+
+**Vehicle guide** shows the shortcuts available in your vehicle. Select **Automatic** to show it for 3–15 seconds the first time you enter each vehicle in a session. Choose **Manual** to use the guide key only, or **Off** to hide it. [View the guide](images/vehicle-guide.png)
 
 **Controller** — Throttle limits apply to the keyboard. Controller triggers keep their analog range. Switching back to the keyboard keeps the selected drive mode.
 
@@ -150,40 +163,23 @@ On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd
 
 Some Duster and Mallard variants have no sprayer. If **Spray Chemicals** is missing from the wheel, check the aircraft and mission. The vehicle guide reflects custom flight bindings.
 
-## Launcher compatibility
+</details>
 
-Select the port your launcher runs. If it’s missing from the list, use **Browse files** to select its executable. Check the destination in **File details** before installing.
-
-- **Installer** — Installation and restore passed on simulated folder layouts for all ten ports below.
-- **In game** — An earlier build received live RPM and gear data on VODKA through Americas Launcher. The current build still needs in-game testing on all ten ports.
+## Support
 
 <details>
-<summary><strong>Requirements by port</strong></summary>
+<summary><strong>Update, repair or uninstall</strong></summary>
 
-All ports require native Windows DLL mod support.
+**Update** · Press the menu key shown on the update banner, or check **Menu → About** later. Close GTA VI, reopen setup and choose **Download & Update**.
 
-| Port | What to check |
-| --- | --- |
-| VODKA | Choose **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. |
-| VIctory Bogdy | Use a build with native mods, such as 2.4 or 2.5. Disable competing menus in the launcher first. |
-| VODKA RDNA | Select the RDNA build’s own executable. |
-| DarlingLucia | Enable native mods in the launcher, then rescan. |
-| Larp AMD | Enable native mods and Xbox button prompts for Vice KBM. |
-| LarpCity | Enable native mods and Xbox button prompts for Vice KBM. |
-| ReVive | Check that mods are enabled for the active installation. |
-| GIMZZY | Use a v5 build with native mod support. Setup blocks older builds without a confirmed loader. |
-| Kelvaroq | Refresh the Mods page, enable the new DLLs and load ViceStart last. |
-| Clancy LARP | Enable native mods and check for duplicate plugins in other mods folders. |
+**Repair** · Select the same launcher. If setup finds damaged settings or missing files, choose **Review repair** to check the proposed changes.
 
-**Other ports** · For VIctory, ReVIctory, Foxhound and Darner, check the selected mods folder. ReVIctory also requires native mods in Launch Overrides. For a custom runner, select its executable and existing `mods` folder.
-
-Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. If either check fails, the dashboard stays inactive.
+**Uninstall** · Select the same launcher and choose **Uninstall & restore**. Setup restores the original files and keeps your preferences. Keep the backups in `%LOCALAPPDATA%\ShiftpointVI\Backups`.
 
 </details>
 
-[Report compatibility][compatibility] · [Report an issue][issue]
-
-## How Shiftpoint VI works
+<details>
+<summary><strong>How it works, backups and file verification</strong></summary>
 
 The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCore provides vehicle data through an adapter. The Windows installer uses **C# and WPF**.
 
@@ -197,7 +193,8 @@ The source code is private. Offline tests cover 329 vehicle definitions, dashboa
 - **Steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Mouse sensitivity is applied in memory while the game runs. The Vice KBM DLL stays unchanged. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
 - **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
-- **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
+
+**Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
 
 <details>
 <summary><strong>Verify the three third-party downloads (SHA-256)</strong></summary>
@@ -235,3 +232,10 @@ To check an archive yourself, open PowerShell in its download folder and run [Ge
 Compare all 64 characters with the value above. A match confirms you have the expected file. It cannot establish that the code is safe or verify the Shiftpoint installer itself.
 
 </details>
+
+</details>
+
+[<img src="images/compatibility.svg" width="180" alt="Report compatibility">][compatibility] &nbsp; [<img src="images/issue.svg" width="148" alt="Report an issue">][issue]
+
+[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
+[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
