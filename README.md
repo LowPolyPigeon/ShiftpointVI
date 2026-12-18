@@ -9,7 +9,8 @@ portwatch-verify-e4zngckxesip
 </p>
 
 <p align="center">
-  <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe"><img src="images/download.svg" alt="Download latest version" width="260"></a><br>
+  <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe"><img src="images/download.svg" alt="Download latest version" width="260"></a> &nbsp;
+  <a href="https://buymeacoffee.com/lowpolypigeon"><img src="images/coffee.svg" alt="Buy me a coffee" width="202"></a><br>
   <sub>Windows x64 &nbsp; · &nbsp; <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt">SHA-256</a></sub>
 </p>
 
