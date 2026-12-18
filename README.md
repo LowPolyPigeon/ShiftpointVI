@@ -6,7 +6,7 @@
 
 - **Four drive modes** with adjustable throttle limits for forward and reverse. Braking stays at full strength.
 - [**Smooth steering and drive memory**](#drive-and-controls) for keyboard drivers. Both are optional.
-- **[Dashboard styles](#dashboard-styles)** with speed, RPM, gear and pedal input. Choose the size, position and units.
+- **[Seven dashboard styles](#dashboard-styles)** including Motorcycle, Marine and Minimal. Choose the size, position and units.
 - **Vehicle controls** for turn signals, hazard lights and convertible roofs.
 
 [![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
@@ -22,7 +22,9 @@
 2. Select the launcher or port you use. Check **File details** before confirming. Setup backs up changed files and downloads any missing [required components](#how-shiftpoint-vi-works) from GitHub.
 3. Start Story Mode. Press **F2** for the menu or **F1** for the vehicle guide. Some ports use **Page Up** and **Page Down**. Setup shows your menu key when it finishes.
 
-**Updates.** When you see **Update available** in the game, open **Menu → About** for instructions. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
+**Updates.** A six-second notice shows your menu key when an update is available. You can also check **Menu → About**. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
+
+**Repair.** Close the game and reopen the installer for the same launcher. If setup detects missing files or damaged settings, choose **Review repair**. Check the proposed changes before confirming. Setup backs up affected files first.
 
 **Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
 
@@ -32,7 +34,7 @@
 
 On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
 
-*These menu screenshots show the development build. See the [HUD preview](#new-hud-preview) for changes since v1.0.4.*
+In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. Automatic shows the controls the first time you enter each vehicle in a session. Choose how long they stay visible, from 3 to 15 seconds.
 
 [![Drive tab showing the Comfort throttle limit at 30% for forward and reverse, with full braking](images/tab-drive.jpg)](images/tab-drive.jpg)
 
@@ -66,7 +68,7 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 
 ## Dashboard styles
 
-**v1.0.4** includes Modern, Sport, Classic and Utility. In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the vehicle. Switch between km/h and mph, move the HUD to any corner and hide individual indicators.
+In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the vehicle. Switch between km/h and mph on the road, move the HUD to any corner and hide individual indicators.
 
 <table>
   <tr>
@@ -81,7 +83,7 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 
 ### New HUD preview
 
-These features are in the development build. The current download is [v1.0.4](https://github.com/LowPolyPigeon/ShiftpointVI/releases/tag/v1.0.4).
+[v1.0.5](https://github.com/LowPolyPigeon/ShiftpointVI/releases/tag/v1.0.5) adds three dashboards and two warning lights.
 
 <table>
   <tr>
