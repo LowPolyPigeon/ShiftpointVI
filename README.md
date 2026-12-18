@@ -6,7 +6,7 @@
 
 - **Four drive modes** with adjustable throttle limits for forward and reverse. Braking stays at full strength.
 - [**Smooth steering and drive memory**](#drive-and-controls) for keyboard drivers. Both are optional.
-- **Four dashboard styles** with speed, RPM, gear and pedal input.
+- **[Dashboard styles](#dashboard-styles)** with speed, RPM, gear and pedal input. Choose the size, position and units.
 - **Vehicle controls** for turn signals, hazard lights and convertible roofs.
 
 [![Download latest version](images/download.svg)](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/Shiftpoint-VI-Setup.exe) &nbsp; [![Report compatibility](images/compatibility.svg)][compatibility] &nbsp; [![Report an issue](images/issue.svg)][issue]
@@ -14,7 +14,7 @@
 [compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
 [issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
 
-**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility)
+**[Release notes](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest)** · [SHA-256 checksum](https://github.com/LowPolyPigeon/ShiftpointVI/releases/latest/download/SHA256SUMS.txt) · [Launcher compatibility](#launcher-compatibility) · [New HUD preview](#new-hud-preview)
 
 ## Installation
 
@@ -32,20 +32,20 @@
 
 On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
 
-*The Drive and Controls previews show the development build.*
+*These menu screenshots show the development build. See the [HUD preview](#new-hud-preview) for changes since v1.0.4.*
 
 [![Drive tab showing the Comfort throttle limit at 30% for forward and reverse, with full braking](images/tab-drive.jpg)](images/tab-drive.jpg)
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab showing automatic dashboard selection"></a><br><strong>Speedo</strong><br>Style, units and size</td>
-    <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab showing the pedal bars in the dashboard preview"></a><br><strong>Dash</strong><br>Lights, signals and pedals</td>
+    <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab with the Motorcycle preview selected by Auto"></a><br><strong>Speedo</strong><br>Styles, size and motion</td>
+    <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab with the amber traction warning preview and separate tire warning switch"></a><br><strong>Dash</strong><br>Lights, pedals and warnings</td>
     <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Controls tab showing a mouse wheel click to toggle hazard lights"></a><br><strong>Controls</strong><br>Vehicle guide, roof and hazards</td>
   </tr>
   <tr>
     <td align="center"><a href="images/tab-alerts.jpg"><img src="images/tab-alerts.jpg" alt="Alerts tab showing a roof notification"></a><br><strong>Alerts</strong><br>Drive mode and roof alerts</td>
     <td align="center"><a href="images/tab-layout.jpg"><img src="images/tab-layout.jpg" alt="Layout tab showing dashboard positioning and shading"></a><br><strong>Layout</strong><br>Position and background</td>
-    <td align="center"><a href="images/tab-menu.jpg"><img src="images/tab-menu.jpg" alt="Menu settings tab showing the shortcut for opening the menu"></a><br><strong>Menu</strong><br>Shortcut, size and opacity</td>
+    <td align="center"><a href="images/tab-menu.jpg"><img src="images/tab-menu.jpg" alt="About with live checks for ViceHook, ViCore, Vice KBM bindings and telemetry"></a><br><strong>Menu</strong><br>Shortcuts and diagnostics</td>
   </tr>
 </table>
 
@@ -66,7 +66,7 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 
 ## Dashboard styles
 
-**Auto** selects a style based on the vehicle. A manual selection applies to all vehicles. You can switch between km/h and mph, move the HUD to any corner and hide individual indicators.
+**v1.0.4** includes Modern, Sport, Classic and Utility. In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the vehicle. Switch between km/h and mph, move the HUD to any corner and hide individual indicators.
 
 <table>
   <tr>
@@ -78,6 +78,29 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
     <td width="50%" align="center"><img src="images/utility.jpg" alt="High-contrast amber and white dashboard with a segmented RPM bar"><br><strong>Utility</strong></td>
   </tr>
 </table>
+
+### New HUD preview
+
+These features are in the development build. The current download is [v1.0.4](https://github.com/LowPolyPigeon/ShiftpointVI/releases/tag/v1.0.4).
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/motorcycle.jpg"><img src="images/motorcycle.jpg" alt="Motorcycle dashboard with a segmented amber tachometer and gear indicator"></a><br><strong>Motorcycle</strong><br>Auto selects a high-RPM tachometer and shift indicator on supported motorcycles.</td>
+    <td width="50%" valign="top"><a href="images/marine.jpg"><img src="images/marine.jpg" alt="Marine dashboard at 26.2 knots with a heading of 063 degrees northeast"></a><br><strong>Marine</strong><br>Boats always show speed in knots. Heading appears when available.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="images/minimal.jpg"><img src="images/minimal.jpg" alt="Minimal dashboard showing speed, gear and road units"></a><br><strong>Minimal</strong><br>Select this style for speed and gear only. Enabled warnings appear when needed.</td>
+    <td width="50%" valign="top"><a href="images/warning-lights.jpg"><img src="images/warning-lights.jpg" alt="Sport dashboard with amber traction loss and pink tire warnings between the lights and drive modes"></a><br><strong>Road warnings</strong><br>Amber flashes during a skid or burnout. Pink stays on until the tire is repaired.</td>
+  </tr>
+</table>
+
+**Speedo → Style** shows each of the seven layouts for two seconds on Auto. Your in-game dashboard stays matched to the vehicle. **Dynamic HUD** dims the display when stopped. **Startup sweep** briefly moves the gauge when you start the engine.
+
+**Dash** lets you toggle each warning separately. The traction indicator uses vehicle movement and available telemetry to detect a skid. It never changes grip. The comparison below shows both warnings active on all six compatible styles.
+
+[![Modern, Sport, Classic, Utility, Motorcycle and Minimal dashboards with both warning lights active](images/road-indicators.jpg)](images/road-indicators.jpg)
+
+**[Menu → About](images/tab-menu.jpg)** shows whether ViceHook is running, ViCore is loaded, Vice KBM bindings were found and live RPM and gear data are available.
 
 ## Keyboard and mouse controls
 
@@ -153,7 +176,7 @@ Shiftpoint checks for game build `1794606036` and the ViceHook functions it need
 
 The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCore provides vehicle data through an adapter. The Windows installer uses **C# and WPF**.
 
-The source code is private. Offline tests cover 329 vehicle definitions, all four dashboard styles, Auto mode, corrupted downloads and modified backups.
+The source code is private. Offline tests cover 329 vehicle definitions, dashboard selection, speed units, warning indicators, corrupted downloads and modified backups.
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
