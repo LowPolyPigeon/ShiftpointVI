@@ -87,12 +87,16 @@ The [vehicle guide](images/vehicle-guide.png) shows **Wheel click** and **Hold w
 | --- | --- |
 | <kbd>F2</kbd> | Open the mod menu. |
 | <kbd>F1</kbd> | Show the controls for the current vehicle, including flight controls in the pilot seat. |
+| Hold <kbd>W</kbd> or <kbd>S</kbd> | Start moving as you take the driver’s seat. If the engine stays off at a standstill, Shiftpoint retries once. |
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
 | Tilt the mouse wheel left or right | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
 | Hold the mouse wheel | Look behind with standard Vice KBM bindings. |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
+| <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | Operate the lift on forklifts and telehandlers. Use the regular horn key to honk. |
+
+The dashboard hides when you open the pause menu or map. While aiming or using the weapon or radio wheel, the game takes priority over conflicting vehicle shortcuts.
 
 On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
 
@@ -107,7 +111,10 @@ On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd
 | Left click or <kbd>Num 8</kbd> | Nose down | Nose down |
 | <kbd>A</kbd> / <kbd>D</kbd> | Roll left / right | Roll left / right |
 | Tilt the mouse wheel or use <kbd>Num 4</kbd> / <kbd>Num 6</kbd> | Yaw left / right | Yaw left / right |
-| <kbd>H</kbd> | Toggle landing gear where available | — |
+| <kbd>Ctrl</kbd> or <kbd>H</kbd> | Toggle retractable landing gear | — |
+| Hold <kbd>Tab</kbd>, select **Spray Chemicals**, then hold <kbd>Shift</kbd> | Use the sprayer on equipped crop dusters | — |
+
+Some Duster and Mallard variants have no sprayer. If **Spray Chemicals** is missing from the wheel, check the aircraft and mission. The vehicle guide reflects custom flight bindings.
 
 ## Launcher compatibility
 
