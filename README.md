@@ -20,7 +20,9 @@
 
 1. Close GTA VI and run `Shiftpoint-VI-Setup.exe`. The Windows installer is unsigned.
 2. Select the launcher or port you use. Check **File details** before confirming. Setup backs up changed files and downloads any missing [required components](#how-shiftpoint-vi-works) from GitHub.
-3. Start Story Mode. Press **F2** for the menu or **F1** for the vehicle guide. Some ports use **Page Up** and **Page Down**. Setup shows your menu key when it finishes.
+3. Start Story Mode. Press **F2** to open the menu. **F1** shows the vehicle guide **only while you’re in a vehicle**.
+
+Some ports use **Page Up** for the menu and **Page Down** for the guide. Setup shows your menu key when it finishes.
 
 **Updates.** A six-second notice shows your menu key when an update is available. You can also check **Menu → About**. Close GTA VI, reopen the installer and choose **Download & Update**. Review the changes before installing.
 
@@ -34,6 +36,8 @@
 
 On VODKA, press <kbd>F2</kbd> to open the menu. Use <kbd>Tab</kbd> to switch tabs and the arrow keys to adjust settings. In **Drive**, set how much throttle <kbd>W</kbd> and <kbd>S</kbd> apply in each mode.
 
+**[Controls → Mouse sensitivity](images/tab-controls.jpg)** adjusts the camera both on foot and in vehicles. Use <kbd>←</kbd> and <kbd>→</kbd> to change it instantly. Press <kbd>Enter</kbd> or <kbd>Space</kbd> to use your original Vice KBM value. Live adjustment requires the supported Vice KBM build (2026.12.14).
+
 In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. Automatic shows the controls the first time you enter each vehicle in a session. Choose how long they stay visible, from 3 to 15 seconds.
 
 [![Drive tab showing the Comfort throttle limit at 30% for forward and reverse, with full braking](images/tab-drive.jpg)](images/tab-drive.jpg)
@@ -42,7 +46,7 @@ In **Controls**, set **Vehicle guide** to **Automatic**, **Manual** or **Off**. 
   <tr>
     <td width="33%" align="center"><a href="images/tab-speedo.jpg"><img src="images/tab-speedo.jpg" alt="Speedo tab with the Motorcycle preview selected by Auto"></a><br><strong>Speedo</strong><br>Styles, size and night mode</td>
     <td width="33%" align="center"><a href="images/tab-dash.jpg"><img src="images/tab-dash.jpg" alt="Dash tab with the amber traction warning preview and separate tire warning switch"></a><br><strong>Dash</strong><br>Lights, pedals and warnings</td>
-    <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Controls tab showing a mouse wheel click to toggle hazard lights"></a><br><strong>Controls</strong><br>Vehicle guide, roof and hazards</td>
+    <td width="33%" align="center"><a href="images/tab-controls.jpg"><img src="images/tab-controls.jpg" alt="Mouse sensitivity for the in-game camera, with a character on foot"></a><br><strong>Controls</strong><br>Mouse sensitivity and vehicle shortcuts</td>
   </tr>
   <tr>
     <td align="center"><a href="images/tab-alerts.jpg"><img src="images/tab-alerts.jpg" alt="Alerts tab showing a roof notification"></a><br><strong>Alerts</strong><br>Drive mode and roof alerts</td>
@@ -115,7 +119,8 @@ In **Speedo → Style**, choose a dashboard or leave it on **Auto** to match the
 | Default shortcut | Action |
 | --- | --- |
 | <kbd>F2</kbd> | Open the mod menu. |
-| <kbd>F1</kbd> | Show the controls for the current vehicle, including flight controls in the pilot seat. |
+| <kbd>Caps Lock</kbd> | Toggle Focus on foot. Hold or tap to send a single command. |
+| <kbd>F1</kbd> | Toggle the vehicle guide. Only works in a vehicle. Pilots see flight controls. |
 | Hold <kbd>W</kbd> or <kbd>S</kbd> | Start moving as you take the driver’s seat. If the engine stays off at a standstill, Shiftpoint retries once. |
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
 | <kbd>Left Alt</kbd> | Cycle through Slow (10%), Comfort (30%), Normal (50%) and Sport (100%). |
@@ -185,10 +190,12 @@ The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCo
 The source code is private. Offline tests cover 329 vehicle definitions, dashboard selection, speed units, warning indicators, corrupted downloads and modified backups.
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
+- **Loader conflicts.** On VODKA and Americas, setup backs up recognized extra copies of ViceHook. It checks the original game file before replacing a supported TrueKeys loader. Unrecognized loaders still require review.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
+- **Focus.** With Vice KBM 2026.12.14 and the default Caps Lock binding, setup backs up the bindings and assigns the key to Shiftpoint. This prevents a second command while you hold the key. Custom Focus shortcuts stay unchanged.
 - **Smooth steering.** Only supported cars and motorcycles use smoothing. When you enter a parked vehicle with the engine off, Shiftpoint waits for ignition or movement before taking over A/D. If steering stops responding, it returns A/D to Vice KBM.
 - **Steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
-- **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
+- **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Mouse sensitivity is applied in memory while the game runs. The Vice KBM DLL stays unchanged. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
 - **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
 - **Removing the mod.** Keep the backup folder at `%LOCALAPPDATA%\ShiftpointVI\Backups`. Reopen setup, select the same launcher and choose **Uninstall & restore**. Setup checks the backups before restoring the original files and controls. It keeps your Shiftpoint preferences.
 
