@@ -16,16 +16,18 @@ portwatch-verify-e4zngckxesip
 
 ## Quick start
 
-1. Close GTA VI. Run the unsigned installer and select your launcher.
-2. Review **File details**. Setup backs up files and downloads missing components.
-3. Start Story Mode. By default, <kbd>F2</kbd> opens the menu and <kbd>F1</kbd> shows the guide **only in a vehicle**.
+1. Close GTA VI, run the unsigned `Shiftpoint-VI-Setup.exe` and select your launcher.
+2. Select **Continue** and choose **TrueKeys** (recommended) or **Vice KBM**. Review **File details** and select **Install Shiftpoint VI**.
+3. Start Story Mode. By default, <kbd>F2</kbd> opens the menu and <kbd>F1</kbd> shows the guide **only in a vehicle**. Setup shows your keys when it finishes.
+
+**Already using Vice KBM?** Setup preselects TrueKeys on supported installs and updates. To keep Vice KBM, select it before confirming. Switching to or from TrueKeys affects **every launcher using the same game folder**.
 
 <details>
 <summary><strong>Launcher compatibility and alternate keys</strong></summary>
 
-Choose the port you launch. If it’s missing, select **Browse files** and choose its executable. Check the destination in **File details**. Setup reuses or downloads ViceHook, ViCore and Vice KBM.
+Choose the runner you use to play. For Bogdy through Americas, select **VIctory Bogdy**. If your runner is missing, choose **Browse files** and select its executable. Check the destination in **File details**. TrueKeys requires the original game loader. Select `game_scarlett_master.exe` if prompted.
 
-Shiftpoint checks for game build `1794606036` and the ViceHook functions it needs. Each port needs native Windows DLL support. Setup and restore were tested on simulated folders for the ten ports below. In-game support still depends on your build.
+Each runner needs native Windows DLL support. Shiftpoint checks for build `1794606036` and the required ViceHook functions. **TrueKeys 0.6.2 was tested in game only on VODKA through Americas Launcher.** For other runners, we checked file layouts and backups.
 
 | Port | What to check |
 | --- | --- |
@@ -42,7 +44,7 @@ Shiftpoint checks for game build `1794606036` and the ViceHook functions it need
 
 **Other ports** · For VIctory, ReVIctory, Foxhound and Darner, check the selected mods folder. ReVIctory also requires native mods in Launch Overrides. For a custom runner, select its executable and existing `mods` folder.
 
-Some ports use <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup shows your menu key when it finishes.
+**Menu / vehicle guide** · VIctory Bogdy uses <kbd>K</kbd> / <kbd>Page Down</kbd>. If K is taken, follow the in-game hint. VIctory, ReVIctory, ReVive, Foxhound and Darner use <kbd>Page Up</kbd> / <kbd>Page Down</kbd>. Setup keeps custom keys.
 
 </details>
 
@@ -105,7 +107,7 @@ Both options start off. In Controls, you can also turn off [manual hazards](imag
 <details open>
 <summary><strong>Menu settings and diagnostics</strong></summary>
 
-Use <kbd>Tab</kbd> to switch tabs and the arrow keys to select and adjust settings. Press <kbd>Enter</kbd> to change a shortcut.
+Use <kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> to switch tabs. Move through settings with <kbd>↑</kbd> / <kbd>↓</kbd> and adjust them with <kbd>←</kbd> / <kbd>→</kbd>. Scroll down in **Controls** for shortcuts and mouse sensitivity.
 
 <p align="center">
   <a href="images/tab-speedo.jpg"><img width="32%" src="images/tab-speedo.jpg" alt="Speedo tab"></a>
@@ -121,36 +123,43 @@ Use <kbd>Tab</kbd> to switch tabs and the arrow keys to select and adjust settin
   <br><sub>Alerts &nbsp; / &nbsp; Layout &nbsp; / &nbsp; Menu</sub>
 </p>
 
-- **Mouse sensitivity** adjusts the camera on foot and in vehicles. With Vice KBM 2026.12.14, changes take effect immediately. Press Enter or Space to restore the original value.
-- **Menu → About** checks ViceHook, ViCore, Vice KBM and vehicle telemetry. Open **Controls** in the panel header to see your shortcuts and resolve conflicts.
+- **Mouse sensitivity** adjusts the camera on foot and in vehicles. Press <kbd>Enter</kbd> to restore 1.0× with the Shiftpoint TrueKeys profile or the original sensitivity with Vice KBM 2026.12.14.
+- In **Menu → About**, use <kbd>←</kbd> / <kbd>→</kbd> to switch between **Diagnostics**, **Controls** and **Update** when available.
+- **Diagnostics** checks ViceHook, ViCore and your input plugin on entry. Telemetry stays live while the panel is open.
+- For TrueKeys, **Running** confirms the plugin is active. **Profile detected** means Shiftpoint found your bindings but couldn’t confirm the plugin is running. Leave Diagnostics and return to check again.
+- **Controls** shows your active shortcuts and how to fix conflicts. If there are several, press <kbd>Enter</kbd> for the next one or <kbd>Space</kbd> for the previous one.
 
 </details>
 
 <details open>
 <summary><strong>Keyboard, mouse and flight controls</strong></summary>
 
-In **Controls**, press <kbd>Enter</kbd> on **Drive mode key**, **Hazard key** or **Horn / nitro key**, then press the new key. Check **Menu → About → Controls** if a shortcut stops working.
+To change a shortcut, select **Drive mode key**, **Hazard key** or **Horn / nitro key** in **Controls**. Press <kbd>Enter</kbd>, then the new key. If it conflicts with a known binding, Shiftpoint keeps your previous key.
 
 ![Switching to Sport with Left Alt and opening the convertible roof with T](images/controls.jpg)
 
 | Default shortcut | Action |
 | --- | --- |
 | <kbd>F2</kbd> | Open the mod menu. |
-| <kbd>Caps Lock</kbd> | Toggle Focus on foot. Hold or tap to send a single command. |
+| <kbd>Caps Lock</kbd> | Focus on foot. |
 | <kbd>F1</kbd> | Toggle the vehicle guide. Only works in a vehicle. Pilots see flight controls. |
 | Hold <kbd>W</kbd> or <kbd>S</kbd> | Start moving as you take the driver’s seat. If the engine stays off at a standstill, Shiftpoint retries once. |
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
 | <kbd>Left Alt</kbd> | Switch drive mode. Default limits are 10%, 30%, 50% and 100%. |
 | <kbd>Shift</kbd> | Tap for the horn. Hold for nitro on supported vehicles. |
-| Tilt the mouse wheel left or right | Signal a turn. |
+| <kbd>←</kbd> / <kbd>→</kbd> or <kbd>[</kbd> / <kbd>]</kbd> | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
-| Hold the mouse wheel | Look behind with standard Vice KBM bindings. |
+| Hold the mouse wheel | Look behind. |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
-| <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | Operate the lift on forklifts and telehandlers. Use the regular horn key to honk. |
+| <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | With TrueKeys, lean on motorcycles or operate the lift, arm or blade on supported machines. |
+| Hold <kbd>Space</kbd> + <kbd>A</kbd> / <kbd>D</kbd> | Turn more tightly on supported boats with TrueKeys. |
 
-On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd>Page Up</kbd> for the menu and <kbd>Page Down</kbd> for the guide. Setup keeps existing key bindings and shows your menu key on the final screen.
+With **TrueKeys**, press <kbd>Q</kbd> to toggle the radio menu in cars. On the Brute B3000, hold the left mouse button to curl the bucket and release to return it. The guide stays available on heavy equipment even when drive modes and the dashboard are disabled.
 
-**Vehicle guide** shows the shortcuts available in your vehicle. Select **Automatic** to show it for 3–15 seconds the first time you enter each vehicle in a session. Choose **Manual** to use the guide key only, or **Off** to hide it. [View the guide](images/vehicle-guide.png)
+The [vehicle guide](images/vehicle-guide.png) shows supported bindings for your current vehicle. The game’s own prompts can differ.
+
+- In **Controls → Vehicle guide**, choose **Automatic** to show the guide for 3–15 seconds the first time you drive each vehicle in a session. **Manual** uses the guide key only. **Off** hides it.
+- **Guide corner** moves the guide to either side. **Guide background** starts **Off**. Increase opacity in 5% steps for more contrast behind the white keys and shadowed labels.
 
 **Controller** — Throttle limits apply to the keyboard. Controller triggers keep their analog range. Switching back to the keyboard keeps the selected drive mode.
 
@@ -159,14 +168,13 @@ On VIctory, Bogdy, ReVIctory, ReVive, Foxhound and Darner, the defaults are <kbd
 | Default controls | Plane | Helicopter |
 | --- | --- | --- |
 | <kbd>W</kbd> / <kbd>S</kbd> | Increase power / reduce power or brake | Ascend / descend |
-| Right click or <kbd>Num 5</kbd> | Nose up | Nose up |
-| Left click or <kbd>Num 8</kbd> | Nose down | Nose down |
+| Right click | Nose up | Nose up |
+| Left click | Nose down | Nose down |
 | <kbd>A</kbd> / <kbd>D</kbd> | Roll left / right | Roll left / right |
-| Tilt the mouse wheel or use <kbd>Num 4</kbd> / <kbd>Num 6</kbd> | Yaw left / right | Yaw left / right |
+| <kbd>Q</kbd> / <kbd>E</kbd> | Yaw left / right | Yaw left / right |
 | <kbd>Ctrl</kbd> or <kbd>H</kbd> | Toggle retractable landing gear | — |
-| Hold <kbd>Tab</kbd>, select **Spray Chemicals**, then hold <kbd>Shift</kbd> | Use the sprayer on equipped crop dusters | — |
 
-Some Duster and Mallard variants have no sprayer. If **Spray Chemicals** is missing from the wheel, check the aircraft and mission. The vehicle guide reflects custom flight bindings.
+With TrueKeys, <kbd>G</kbd> also toggles landing gear on equipped planes. Check the guide for custom flight bindings.
 
 </details>
 
@@ -175,9 +183,15 @@ Some Duster and Mallard variants have no sprayer. If **Spray Chemicals** is miss
 <details>
 <summary><strong>Update, repair or uninstall</strong></summary>
 
-**Update** · Press the menu key shown on the update banner, or check **Menu → About** later. Close GTA VI, reopen setup and choose **Download & Update**.
+**Update** · Press the menu key while the update banner is visible, or open **Menu → About → Update** later.
 
-**Repair** · Select the same launcher. If setup finds damaged settings or missing files, choose **Review repair** to check the proposed changes.
+1. Close GTA VI. In setup 1.0.9 or 1.0.10, choose **Download & Update**. Downloading the installer alone leaves your controls unchanged.
+2. In setup 1.0.11, select the same launcher if prompted. Choose **View update** if you’re on the home screen, then **Review controls**.
+3. TrueKeys is preselected when supported. Select **Vice KBM** to stay on it. Select **Install update** and review any confirmation.
+
+**Switch controls** · With GTA VI closed, reopen setup for the same launcher. Choose **Switch controls**, select the profile you want and review the summary. Select **Switch controls** again and confirm.
+
+**Repair** · If setup detects missing files or damaged settings, choose **Repair files** and review the proposed fixes. Repairs keep your current controls.
 
 **Uninstall** · Select the same launcher and choose **Uninstall & restore**. Setup restores the original files and keeps your preferences. Keep the backups in `%LOCALAPPDATA%\ShiftpointVI\Backups`.
 
@@ -186,23 +200,24 @@ Some Duster and Mallard variants have no sprayer. If **Spray Chemicals** is miss
 <details>
 <summary><strong>How it works, backups and file verification</strong></summary>
 
-The dashboard and driving controls use **C++**. ViceHook loads the mod, and ViCore provides vehicle data through an adapter. The Windows installer uses **C# and WPF**.
+ViceHook loads Shiftpoint, and ViCore supplies vehicle data through an adapter. Setup keeps compatible versions, including newer ViceHook builds. When it needs to download ViceHook, it uses **0.11.0**.
 
-The source code is private. Offline tests cover 329 vehicle definitions, dashboard selection, speed units, warning indicators, corrupted downloads and modified backups.
+Shiftpoint uses C++ for the mod and C# with WPF for setup. The source code is private. Offline tests cover 329 vehicle definitions, dashboard selection, speed units, warning indicators, corrupted downloads and modified backups.
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
-- **Loader conflicts.** On VODKA and Americas, setup backs up recognized extra copies of ViceHook. It checks the original game file before replacing a supported TrueKeys loader. Unrecognized loaders still require review.
+- **TrueKeys profile.** Setup uses the official 0.6.2 DLL and adapts `truekeys.ini` for driving, Jumpstart, aircraft and equipment. It backs up Vice KBM and its prompts and keeps your Vice bindings. If setup can’t merge an existing profile, **Back up & create** saves the old profile before replacing it with Shiftpoint’s settings.
+- **Loader conflicts.** On VODKA and Americas, setup backs up recognized extra copies of ViceHook. It verifies the original game loader before enabling TrueKeys or switching back to Vice KBM. Either change affects all launchers sharing the game folder. Unrecognized loaders still require review.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
 - **Focus.** With Vice KBM 2026.12.14 and the default Caps Lock binding, setup backs up the bindings and assigns the key to Shiftpoint. This prevents a second command while you hold the key. Custom Focus shortcuts stay unchanged.
-- **Smooth steering.** Only supported cars and motorcycles use smoothing. When you enter a parked vehicle with the engine off, Shiftpoint waits for ignition or movement before taking over A/D. If steering stops responding, it returns A/D to Vice KBM.
-- **Steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
-- **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Mouse sensitivity is applied in memory while the game runs. The Vice KBM DLL stays unchanged. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
-- **Update checks.** The mod and installer each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. Only the installer downloads updates, and only when you choose **Download & Update**. It checks the file against GitHub’s SHA-256 digest and verifies the product version before opening it.
+- **Smooth steering.** Only supported cars and motorcycles use smoothing. When you enter a parked vehicle with the engine off, Shiftpoint waits for ignition or movement before taking over A/D. The TrueKeys profile lets Shiftpoint handle road steering directly.
+- **Vice KBM steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
+- **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Camera changes are saved in `truekeys.ini` for TrueKeys or applied in memory for Vice KBM. Each keeps its own sensitivity. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
+- **Update checks.** The mod and setup each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. In setup 1.0.11, choose **Get version** and then **Download & update**. Setup checks the download against GitHub’s SHA-256 digest and verifies the product version before opening it.
 
 **Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
 
 <details>
-<summary><strong>Verify the three third-party downloads (SHA-256)</strong></summary>
+<summary><strong>Verify third-party downloads (SHA-256)</strong></summary>
 
 Setup reuses matching copies of these components. When it needs a download, it checks both the archive and the main DLL against the expected SHA-256 values. A mismatch stops installation.
 
@@ -222,7 +237,13 @@ The links below point to the authors’ releases. These hashes cover the **downl
 
 Setup takes only `ViCore.dll` from this archive. ViCore looks for a file named `Coastline.dll`, so Shiftpoint uses that name for its own vehicle data adapter.
 
-**[Vice KBM 2026.12.14](https://github.com/Eckanom/ViceKBM/releases/tag/v2026.12.14)** by Eckanom · `ViceKBM-manual-2026.12.14.zip`
+**[TrueKeys 0.6.2](https://github.com/FiveNine/truekeys/releases/tag/v0.6.2)** by FiveNine · `truekeys-0.6.2-windows.zip` (recommended)
+
+```text
+825A7727980AAEE9FAEB8F1825960881A99916BBBBA2D527D284FF4F1134C4FC
+```
+
+**[Vice KBM 2026.12.14](https://github.com/Eckanom/ViceKBM/releases/tag/v2026.12.14)** by Eckanom · `ViceKBM-manual-2026.12.14.zip` (alternative)
 
 ```text
 61BDFEB2A94E047BACF2DB1E9B953BB5DF69D8A7207754AE708F9099EB4BF0E9
@@ -242,5 +263,5 @@ Compare all 64 characters with the value above. A match confirms you have the ex
 
 [<img src="images/compatibility.svg" width="180" alt="Report compatibility">][compatibility] &nbsp; [<img src="images/issue.svg" width="148" alt="Report an issue">][issue]
 
-[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
-[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
+[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20TrueKeys%20or%20Vice%20KBM%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
+[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20TrueKeys%20or%20Vice%20KBM%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
