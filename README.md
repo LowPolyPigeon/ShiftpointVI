@@ -17,16 +17,10 @@ portwatch-verify-e4zngckxesip
 ## Quick start
 
 1. Close GTA VI, run the unsigned `Shiftpoint-VI-Setup.exe` and select your launcher.
-2. Select **Continue** and review your keyboard and mouse controls. Check **File details** and select **Install Shiftpoint VI**.
+2. Select **Continue** and choose **TrueKeys** (recommended) or **Vice KBM**. Review **File details** and select **Install Shiftpoint VI**.
 3. Start Story Mode. By default, <kbd>F2</kbd> opens the menu and <kbd>F1</kbd> shows the guide **only in a vehicle**. Setup shows your keys when it finishes.
 
-| Your setup | Preselected controls | Other choices |
-| --- | --- | --- |
-| Official VODKA with TrueKeys active | [**TrueKeys**](images/update-truekeys.png) | VODKA Native, Vice KBM |
-| Official VODKA without active TrueKeys | [**VODKA Native**](images/vodka-install.png) | TrueKeys, Vice KBM |
-| Other supported runners | **TrueKeys** when available | Vice KBM |
-
-These choices apply to new installations and updates. Official VODKA works standalone and through Americas Launcher. **TrueKeys** is recommended. To keep **Vice KBM**, select it before confirming. Switching to or from TrueKeys affects **every launcher using the same game folder**.
+**Already using Vice KBM?** Setup preselects TrueKeys on supported installs and updates. To keep Vice KBM, select it before confirming. Switching to or from TrueKeys affects **every launcher using the same game folder**.
 
 <details>
 <summary><strong>Launcher compatibility and alternate keys</strong></summary>
@@ -38,7 +32,7 @@ Each runner needs native Windows DLL support. Shiftpoint checks for build `17946
 | Port | What to check |
 | --- | --- |
 | VODKA | Choose **Americas Launcher** for its VODKA profile or **VODKA** for a standalone installation. |
-| VIctory Bogdy | Use a build with native mods and disable competing menus first. With TrueKeys, setup turns off Bogdy’s own keyboard and mouse controls on verified AMD builds 2.4 through 2.7. |
+| VIctory Bogdy | Use a build with native mods, such as 2.4 or 2.5. Disable competing menus in the launcher first. |
 | VODKA RDNA | Select the RDNA build’s own executable. |
 | DarlingLucia | Enable native mods in the launcher, then rescan. |
 | Larp AMD | Enable native mods and Xbox button prompts for Vice KBM. |
@@ -129,7 +123,7 @@ Use <kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> to switch tabs. Move thr
   <br><sub>Alerts &nbsp; / &nbsp; Layout &nbsp; / &nbsp; Menu</sub>
 </p>
 
-- **Mouse sensitivity** adjusts the camera on foot and in vehicles. On VODKA Native, use <kbd>F10</kbd> in VODKA. For TrueKeys and Vice KBM, use Shiftpoint’s Controls menu. Press <kbd>Enter</kbd> to restore 1.0× with the Shiftpoint TrueKeys profile or the original sensitivity with Vice KBM 2026.12.14.
+- **Mouse sensitivity** adjusts the camera on foot and in vehicles. Press <kbd>Enter</kbd> to restore 1.0× with the Shiftpoint TrueKeys profile or the original sensitivity with Vice KBM 2026.12.14.
 - In **Menu → About**, use <kbd>←</kbd> / <kbd>→</kbd> to switch between **Diagnostics**, **Controls** and **Update** when available.
 - **Diagnostics** checks ViceHook, ViCore and your input plugin on entry. Telemetry stays live while the panel is open.
 - For TrueKeys, **Running** confirms the plugin is active. **Profile detected** means Shiftpoint found your bindings but couldn’t confirm the plugin is running. Leave Diagnostics and return to check again.
@@ -152,21 +146,17 @@ To change a shortcut, select **Drive mode key**, **Hazard key** or **Horn / nitr
 | Hold <kbd>W</kbd> or <kbd>S</kbd> | Start moving as you take the driver’s seat. If the engine stays off at a standstill, Shiftpoint retries once. |
 | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Complete Jumpstart with Smooth steering on or off. |
 | <kbd>Left Alt</kbd> | Switch drive mode. Default limits are 10%, 30%, 50% and 100%. |
-| <kbd>B</kbd> on VODKA Native, <kbd>Shift</kbd> on TrueKeys or Vice KBM | Tap for the horn. Hold for nitro on supported vehicles. |
-| <kbd>←</kbd> / <kbd>→</kbd> | Signal a turn and cancel hazard lights. TrueKeys also supports <kbd>[</kbd> / <kbd>]</kbd>. |
+| <kbd>Shift</kbd> | Tap for the horn. Hold for nitro on supported vehicles. |
+| <kbd>←</kbd> / <kbd>→</kbd> or <kbd>[</kbd> / <kbd>]</kbd> | Signal a turn. |
 | Click the mouse wheel | Toggle hazard lights. |
 | Hold the mouse wheel | Look behind. |
 | <kbd>T</kbd> or <kbd>Mouse 4</kbd> | Open or close the roof on compatible convertibles at 30 km/h or less. |
 | <kbd>Shift</kbd> / <kbd>Ctrl</kbd> | With TrueKeys, lean on motorcycles or operate the lift, arm or blade on supported machines. |
 | Hold <kbd>Space</kbd> + <kbd>A</kbd> / <kbd>D</kbd> | Turn more tightly on supported boats with TrueKeys. |
 
-With **[VODKA Native](images/vodka-native-guide.png)**, hold <kbd>Right Alt</kbd> to control the right stick with the mouse. <kbd>Shift</kbd> and <kbd>Ctrl</kbd> handle lean. <kbd>N</kbd> sounds the built-in horn. <kbd>E</kbd> also signals right. Use <kbd>[</kbd> and <kbd>]</kbd> for aim sensitivity.
-
 With **TrueKeys**, press <kbd>Q</kbd> to toggle the radio menu in cars. On the Brute B3000, hold the left mouse button to curl the bucket and release to return it. The guide stays available on heavy equipment even when drive modes and the dashboard are disabled.
 
 The [vehicle guide](images/vehicle-guide.png) shows supported bindings for your current vehicle. The game’s own prompts can differ.
-
-At **Pay ’n’ Spray and mod shops**, the dashboard, guide and notifications stay hidden while the shop menu is open. A pinned guide also hides in game menus, on the phone and during quick selection. It returns automatically when you resume driving.
 
 - In **Controls → Vehicle guide**, choose **Automatic** to show the guide for 3–15 seconds the first time you drive each vehicle in a session. **Manual** uses the guide key only. **Off** hides it.
 - **Guide corner** moves the guide to either side. **Guide background** starts **Off**. Increase opacity in 5% steps for more contrast behind the white keys and shadowed labels.
@@ -178,11 +168,11 @@ At **Pay ’n’ Spray and mod shops**, the dashboard, guide and notifications s
 | Default controls | Plane | Helicopter |
 | --- | --- | --- |
 | <kbd>W</kbd> / <kbd>S</kbd> | Increase power / reduce power or brake | Ascend / descend |
-| Native <kbd>Ctrl</kbd> · TrueKeys or Vice KBM right click | Nose up | Nose up |
-| Native <kbd>Shift</kbd> · TrueKeys or Vice KBM left click | Nose down | Nose down |
+| Right click | Nose up | Nose up |
+| Left click | Nose down | Nose down |
 | <kbd>A</kbd> / <kbd>D</kbd> | Roll left / right | Roll left / right |
 | <kbd>Q</kbd> / <kbd>E</kbd> | Yaw left / right | Yaw left / right |
-| Native <kbd>G</kbd> · TrueKeys or Vice KBM <kbd>Ctrl</kbd> or <kbd>H</kbd> | Toggle retractable landing gear | — |
+| <kbd>Ctrl</kbd> or <kbd>H</kbd> | Toggle retractable landing gear | — |
 
 With TrueKeys, <kbd>G</kbd> also toggles landing gear on equipped planes. Check the guide for custom flight bindings.
 
@@ -195,15 +185,13 @@ With TrueKeys, <kbd>G</kbd> also toggles landing gear on equipped planes. Check 
 
 **Update** · Press the menu key while the update banner is visible, or open **Menu → About → Update** later.
 
-1. Close GTA VI and open the latest installer. Downloading the installer alone leaves your controls unchanged.
-2. Select the same launcher if prompted. Choose **View update** on the home screen, then **Review controls**.
-3. If TrueKeys is already active on VODKA, it stays selected. To keep Vice KBM, select it on this screen. Choose **Install update** and review any confirmation.
+1. Close GTA VI. In setup 1.0.9 or 1.0.10, choose **Download & Update**. Downloading the installer alone leaves your controls unchanged.
+2. In setup 1.0.11, select the same launcher if prompted. Choose **View update** if you’re on the home screen, then **Review controls**.
+3. TrueKeys is preselected when supported. Select **Vice KBM** to stay on it. Select **Install update** and review any confirmation.
 
 **Switch controls** · With GTA VI closed, reopen setup for the same launcher. Choose **Switch controls**, select the profile you want and review the summary. Select **Switch controls** again and confirm.
 
 **Repair** · If setup detects missing files or damaged settings, choose **Repair files** and review the proposed fixes. Repairs keep your current controls.
-
-**Already using TrueKeys with Bogdy?** Select **VIctory Bogdy** for standalone or Americas, then update Shiftpoint or choose **Repair files** if offered. Setup backs up the runner’s local input setting and restores it on uninstall. Shared or custom profile paths stay untouched. Check **File details** for warnings.
 
 **Uninstall** · Select the same launcher and choose **Uninstall & restore**. Setup restores the original files and keeps your preferences. Keep the backups in `%LOCALAPPDATA%\ShiftpointVI\Backups`.
 
@@ -218,14 +206,13 @@ Shiftpoint uses C++ for the mod and C# with WPF for setup. The source code is pr
 
 - **Changes to your files.** Open **File details** before confirming. Setup adds the plugins and artwork. It can move conflicting mods to backup. Shared folders can affect more than one launcher.
 - **TrueKeys profile.** Setup uses the official 0.6.2 DLL and adapts `truekeys.ini` for driving, Jumpstart, aircraft and equipment. It backs up Vice KBM and its prompts and keeps your Vice bindings. If setup can’t merge an existing profile, **Back up & create** saves the old profile before replacing it with Shiftpoint’s settings.
-- **VODKA Native.** Setup uses VODKA’s built-in keyboard and mouse controls. It backs up and adjusts the game folder’s `bindings.ini` to separate overlapping shortcuts. Existing sensitivity values are preserved. Other launchers using that file share the changes.
-- **Loader conflicts.** On VODKA and Americas, setup backs up recognized extra copies of ViceHook. It verifies the original game loader before enabling or removing TrueKeys. Either change affects all launchers sharing the game folder. Unrecognized loaders still require review.
+- **Loader conflicts.** On VODKA and Americas, setup backs up recognized extra copies of ViceHook. It verifies the original game loader before enabling TrueKeys or switching back to Vice KBM. Either change affects all launchers sharing the game folder. Unrecognized loaders still require review.
 - **Vice KBM bindings.** Shiftpoint handles acceleration, braking, reverse and bike sprint. In the default aircraft profile, setup reassigns the mouse buttons from shooting and aiming to pitch. It preserves custom aircraft bindings.
 - **Focus.** With Vice KBM 2026.12.14 and the default Caps Lock binding, setup backs up the bindings and assigns the key to Shiftpoint. This prevents a second command while you hold the key. Custom Focus shortcuts stay unchanged.
 - **Smooth steering.** Only supported cars and motorcycles use smoothing. When you enter a parked vehicle with the engine off, Shiftpoint waits for ignition or movement before taking over A/D. The TrueKeys profile lets Shiftpoint handle road steering directly.
 - **Vice KBM steering backup.** `SteeringAssist.exe` backs up the default Vice KBM A/D bindings in `%LOCALAPPDATA%\ShiftpointVI\SteeringBackups` before temporarily unbinding them. It restores the keys when you leave the vehicle, turn smoothing off or exit the game. Custom steering keys stay untouched.
 - **Controls and settings.** ViceHook passes key presses to the mod for navigation, shortcuts and rebinding. Camera changes are saved in `truekeys.ini` for TrueKeys or applied in memory for Vice KBM. Each keeps its own sensitivity. Shiftpoint saves your preferences in `ShiftpointVI.ini` next to the plugin.
-- **Update checks.** The mod and setup each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. When a new version appears in setup, choose **Get version** and then **Download & update**. Setup checks the download against GitHub’s SHA-256 digest and verifies the product version before opening it.
+- **Update checks.** The mod and setup each check [GitHub for the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) at startup. Neither sends gameplay data, key presses or settings. In setup 1.0.11, choose **Get version** and then **Download & update**. Setup checks the download against GitHub’s SHA-256 digest and verifies the product version before opening it.
 
 **Existing plugins.** Setup backs up misplaced or duplicate copies of `VehicleShortcuts.asi` and `DriveModes.asi` and keeps one active copy of each. Unrelated `.asi` files in `mods` can stay where they are.
 
@@ -276,5 +263,5 @@ Compare all 64 characters with the value above. A match confirms you have the ex
 
 [<img src="images/compatibility.svg" width="180" alt="Report compatibility">][compatibility] &nbsp; [<img src="images/issue.svg" width="148" alt="Report an issue">][issue]
 
-[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20VODKA%20Native%2C%20TrueKeys%20or%20Vice%20KBM%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
-[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20VODKA%20Native%2C%20TrueKeys%20or%20Vice%20KBM%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
+[compatibility]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Compatibility%20report%20%E2%80%94%20&body=%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20TrueKeys%20or%20Vice%20KBM%0A-%20Graphics%20card%0A-%20Keyboard%20or%20controller%0A%0A%23%23%23%20Results%0A-%20Installation%0A-%20Dashboard%2C%20RPM%20and%20gears%0A-%20Driving%20controls%0A%0A%23%23%23%20Anything%20else%3F%0A
+[issue]: https://github.com/LowPolyPigeon/ShiftpointVI/issues/new?title=Issue%20%E2%80%94%20&body=%23%23%23%20What%20happened%3F%0A%0A%23%23%23%20What%20did%20you%20expect%3F%0A%0A%23%23%23%20Steps%20to%20reproduce%0A1.%20%0A%0A%23%23%23%20Setup%0A-%20Launcher%20and%20port%20version%0A-%20Shiftpoint%20VI%20version%0A-%20TrueKeys%20or%20Vice%20KBM%0A-%20Keyboard%20or%20controller%0A%0ARemove%20personal%20details%20from%20any%20screenshots%20or%20log%20excerpts%20before%20posting.
