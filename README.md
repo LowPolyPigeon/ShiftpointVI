@@ -88,6 +88,7 @@ Choose **Speedo → Style → Auto** to match your vehicle, or select a style. S
 </p>
 
 - **Motorcycle** adds a shift indicator. Boats use **Marine** with knots and a heading when available.
+- **Live RPM** on game build 1.0.2.1 can come directly from the game when ViCore has no current reading for a car or motorcycle. The gear indicator stays unavailable until valid gear data returns.
 - **Minimal** shows speed and gear. Enabled warnings still appear when needed.
 - **Dynamic HUD** dims the dashboard at a stop. **Startup sweep** animates the gauge at ignition.
 - In **Dash**, turn traction and tire warnings on or off separately. Amber indicates a skid, pink a damaged tire. [Compare the indicators](images/road-indicators.jpg)
@@ -104,6 +105,7 @@ Choose **Speedo → Style → Auto** to match your vehicle, or select a style. S
 Use <kbd>Left Alt</kbd> to cycle through **Slow**, **Comfort**, **Normal** and **Sport**. Adjust forward and reverse throttle in the Drive tab. Braking stays at full strength.
 
 - [Smooth steering](images/smooth-steering.png) eases A/D input on cars and motorcycles at low speed. Press Enter to enable it at 40%. Custom steering keys and controller input stay unchanged.
+- **FAN-E E-Boost** uses A and D to steer with the Shiftpoint TrueKeys profile. W and S keep their usual bicycle controls.
 - [Drive memory](images/drive-memory.png) remembers the last mode for each vehicle model when throttle limits are on.
 
 Both options start off. In Controls, you can also turn off [manual hazards](images/hazard-lights.png) or [automatic hazards](images/automatic-hazards.png) separately. Brake hard from at least 100 km/h to 10 km/h with both signals off to trigger a five-second flash. Accelerating or indicating cancels it.
@@ -200,6 +202,8 @@ With TrueKeys, <kbd>G</kbd> also toggles landing gear on equipped planes. Check 
 3. If TrueKeys is already active on VODKA, it stays selected. To keep Vice KBM, select it on this screen. Choose **Install update** and review any confirmation.
 
 **Switch controls** · With GTA VI closed, reopen setup for the same launcher. Choose **Switch controls**, select the profile you want and review the summary. Select **Switch controls** again and confirm.
+
+**Updating with VISE enabled?** On verified VODKA installations of Shiftpoint 1.0.13, keep your current controls selected. Setup can update just the Shiftpoint plugin and its version file. It stops if other components would need to change. Fresh installs alongside VISE are unsupported.
 
 **Repair** · If setup detects missing files or damaged settings, choose **Repair files** and review the proposed fixes. Repairs keep your current controls.
 
